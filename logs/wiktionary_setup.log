@@ -1,0 +1,24 @@
+[2026-11-24T20:20:45+03:00] Japanese Wiktionary fallback setup started
+[2026-11-24T20:20:45+03:00] Downloading Japanese Wiktionary source · https://kaikki.org/dictionary/downloads/ja/ja-extract.jsonl.gz
+[2026-11-24T20:21:03+03:00] Download progress · 8.0/62.0 MiB
+[2026-11-24T20:21:07+03:00] Download progress · 16.0/62.0 MiB
+[2026-11-24T20:21:10+03:00] Download progress · 24.0/62.0 MiB
+[2026-11-24T20:21:12+03:00] Download progress · 32.0/62.0 MiB
+[2026-11-24T20:21:15+03:00] Download progress · 40.0/62.0 MiB
+[2026-11-24T20:21:17+03:00] Download progress · 48.0/62.0 MiB
+[2026-11-24T20:21:19+03:00] Download progress · 56.0/62.0 MiB
+[2026-11-24T20:21:21+03:00] Download complete · 62.0 MiB · elapsed=36.4s
+[2026-11-24T20:21:39+03:00] Wiktionary fallback index built · entries=133,931 terms=349,941 scanned_lines=671,439 elapsed=17.9s size=78.7 MiB
+[2026-11-24T20:21:39+03:00] Japanese Wiktionary fallback installation completed
+[2026-11-25T16:45:22+03:00] Wiktionary fallback already installed and valid · E:\Download\App\KanjiLens_Fusion\wiktionary_ja.db
+[2026-11-25T16:48:06+03:00] Wiktionary fallback already installed and valid · E:\Download\App\KanjiLens_Fusion\wiktionary_ja.db
+[2026-11-27T20:05:07+03:00] Wiktionary fallback already installed and valid · E:\Download\App\KanjiLens_Fusion\wiktionary_ja.db
+[2026-11-28T18:44:41+03:00] Wiktionary fallback already installed and valid · E:\Download\App\KanjiLens_Fusion\wiktionary_ja.db
+[2026-11-28T18:49:35+03:00] Wiktionary fallback already installed and valid · E:\Download\App\KanjiLens_Fusion\wiktionary_ja.db
+[2026-12-01T17:33:51+03:00] Wiktionary fallback already installed and valid · E:\Download\App\KanjiLens_Fusion\wiktionary_ja.db
+[2026-12-01T23:42:03+03:00] Wiktionary fallback already installed and valid · E:\Download\App\KanjiLens_Fusion\wiktionary_ja.db
+[2026-12-01T23:42:20+03:00] Wiktionary fallback already installed and valid · E:\Download\App\KanjiLens_Fusion\wiktionary_ja.db
+[2026-12-02T04:24:19+03:00] Wiktionary fallback already installed and valid · E:\Download\App\KanjiLens_Fusion\wiktionary_ja.db
+[2026-12-05T12:56:14+03:00] Wiktionary fallback already installed and valid · E:\Download\App\KanjiLens_Fusion\wiktionary_ja.db
+[2026-12-07T09:05:19+03:00] Wiktionary fallback already installed and valid · E:\Download\App\KanjiLens_Fusion\wiktionary_ja.db
+[2026-12-08T06:19:21+03:00] Wiktionary fallback already installed and valid · E:\Download\App\KanjiLens_Fusion\wiktionary_ja.db

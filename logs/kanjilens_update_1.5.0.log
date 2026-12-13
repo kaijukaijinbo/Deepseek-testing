@@ -1,0 +1,14 @@
+﻿[2026-12-11 06:01:16] Update started. Installed=1.4.2 New=1.5.0 Folder=E:\Download\App\KanjiLens_Fusion
+[2026-12-11 06:01:18] Backed up 13 files to E:\Download\App\KanjiLens_Fusion\_old_files_backup\before_update_1.5.0_20261211_060118
+[2026-12-11 06:01:18] All files verified (SHA256).
+[2026-12-11 06:01:27] Syntax and import checks passed.
+[2026-12-11 06:01:46] GPU setup: PyTorch 2.15.0+cpu · GPU usable: False
+[2026-12-11 06:01:47] GPU setup: video adapters: NVIDIA GeForce RTX 4060
+[2026-12-11 06:01:47] GPU setup: NVIDIA driver supports CUDA 13.5 · GPU
+[2026-12-11 06:01:51] GPU setup: installing PyTorch 2.15.0+cu134
+[2026-12-11 06:07:19] Update started. Installed=1.5.0 New=1.5.0 Folder=E:\Download\App\KanjiLens_Fusion
+[2026-12-11 06:07:19] Backed up 14 files to E:\Download\App\KanjiLens_Fusion\_old_files_backup\before_update_1.5.0_20261211_060719
+[2026-12-11 06:07:20] All files verified (SHA256).
+[2026-12-11 06:07:28] Syntax and import checks passed.
+[2026-12-11 06:07:28] GPU setup: skipped: PyTorch could not be imported here
+[2026-12-11 06:07:29] Update finished.

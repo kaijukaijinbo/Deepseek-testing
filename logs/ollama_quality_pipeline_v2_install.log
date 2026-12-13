@@ -1,0 +1,19 @@
+﻿[2026-12-13 02:36:24] Patch started. App=E:\Download\App\KanjiLens_Fusion version=1.5.4
+[2026-12-13T02:36:25] Installed quality pipeline 2.0.0; tests={'mistake_cards': 13, 'fatal_cards': 7, 'mock_calls_full_refinement': 4, 'early_approval_calls': 2}; fatal_cards=7; backup=E:\Download\App\KanjiLens_Fusion\backups\ollama_quality_pipeline_v2_20261213_023625
+[2026-12-13 02:36:26] FAILED: The patched application modules could not be imported: python.exe :   File "<string>", line 1
+At line:425 char:17
++         $out = (& $exe @argList 2>&1 | Out-String)
++                 ~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (  File "<string>", line 1:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+    import sys; sys.path.insert(0, sys.argv[1]); import kanjilens_sentence_quality as q; import kanjilens_core; 
+print(IMPORT_OK: + q.QUALITY_VERSION)
+                                                                                                                       
+        ^
+SyntaxError: invalid syntax
+
+[2026-12-13 02:40:24] Patch started. App=E:\Download\App\KanjiLens_Fusion version=1.5.4
+[2026-12-13T02:40:30] Installed quality pipeline 2.0.0; tests={'mistake_cards': 13, 'fatal_cards': 7, 'mock_calls_full_refinement': 4, 'early_approval_calls': 2}; fatal_cards=7; backup=E:\Download\App\KanjiLens_Fusion\backups\ollama_quality_pipeline_v2_20261213_024030
+[2026-12-13 02:40:31] Payload, syntax, helper import, and kanjilens_core import checks passed.
+[2026-12-13 02:40:31] Patch completed successfully.

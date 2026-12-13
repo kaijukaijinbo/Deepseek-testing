@@ -1,0 +1,14 @@
+﻿[2026-12-11 06:29:13] Update started. Installed=1.5.0 New=1.5.1 Folder=E:\Download\App\KanjiLens_Fusion
+[2026-12-11 06:29:14] Backed up 14 files to E:\Download\App\KanjiLens_Fusion\_old_files_backup\before_update_1.5.1_20261211_062914
+[2026-12-11 06:29:14] All files verified (SHA256).
+[2026-12-11 06:29:15] Syntax and import checks passed.
+[2026-12-11 06:29:15] GPU setup: PyTorch is damaged (an earlier install was interrupted); repairing it
+[2026-12-11 06:29:26] GPU setup: downloading the standard (CPU) PyTorch 2.15.0 to restore OCR
+[2026-12-11 06:30:42] GPU setup: PyTorch 2.15.0+cpu - GPU usable: False
+[2026-12-11 06:30:43] GPU setup: video adapters: NVIDIA GeForce RTX 4060
+[2026-12-11 06:30:43] GPU setup: NVIDIA driver supports CUDA 13.5 - GPU
+[2026-12-11 06:30:44] GPU setup: downloading PyTorch 2.15.0+cu134 (try 1 of 3)
+[2026-12-11 06:31:23] GPU setup: download complete; preparing the safe swap
+[2026-12-11 06:33:49] GPU setup: installing torch-2.15.0+cu134-cp311-cp311-win_amd64.whl
+[2026-12-11 06:37:48] GPU setup: active: 2.15.0+cu134 NVIDIA GeForce RTX 4060
+[2026-12-11 06:37:48] Update finished.

@@ -1,0 +1,30 @@
+[2026-11-25 16:45:20] Downloading hanzi_shapes.kana from https://raw.githubusercontent.com/bovacu/hazi_custom_stroke_data/main/data/strokes.kana
+[2026-11-25 16:45:25] Downloaded hanzi_shapes.kana · bytes=7101162
+[2026-11-25 16:45:25] Downloading hanzi_shapes-index.tsv from https://raw.githubusercontent.com/bovacu/hazi_custom_stroke_data/main/data/strokes-index.tsv
+[2026-11-25 16:45:27] Downloaded hanzi_shapes-index.tsv · bytes=186581
+[2026-11-25 16:45:27] Downloading ARPHICPL.TXT from https://raw.githubusercontent.com/bovacu/hazi_custom_stroke_data/main/ARPHICPL.TXT
+[2026-11-25 16:45:29] Downloaded ARPHICPL.TXT · bytes=6901
+[2026-11-25 16:45:32] Supplemental CJK shape database built and validated · glyphs=9574 paths=112617 哄_strokes=9 rasterizer=KanjiLens whole-shape matcher
+[2026-11-25 16:45:32] Supplemental CJK shape setup finished successfully
+[2026-11-25 16:48:06] Supplemental CJK shape database already valid · glyphs=9574 paths=112617 哄_strokes=9
+[2026-11-25 16:48:06] Supplemental CJK shape setup finished successfully
+[2026-11-27 20:05:11] Supplemental CJK shape database already valid · glyphs=9574 paths=112617 哄_strokes=9
+[2026-11-27 20:05:11] Supplemental CJK shape setup finished successfully
+[2026-11-28 18:44:46] Supplemental CJK shape database already valid · glyphs=9574 paths=112617 哄_strokes=9
+[2026-11-28 18:44:46] Supplemental CJK shape setup finished successfully
+[2026-11-28 18:49:34] Supplemental CJK shape database already valid · glyphs=9574 paths=112617 哄_strokes=9
+[2026-11-28 18:49:35] Supplemental CJK shape setup finished successfully
+[2026-12-01 17:33:52] Supplemental CJK shape database already valid · glyphs=9574 paths=112617 哄_strokes=9
+[2026-12-01 17:33:52] Supplemental CJK shape setup finished successfully
+[2026-12-01 23:42:04] Supplemental CJK shape database already valid · glyphs=9574 paths=112617 哄_strokes=9
+[2026-12-01 23:42:04] Supplemental CJK shape setup finished successfully
+[2026-12-01 23:42:21] Supplemental CJK shape database already valid · glyphs=9574 paths=112617 哄_strokes=9
+[2026-12-01 23:42:21] Supplemental CJK shape setup finished successfully
+[2026-12-02 04:24:20] Supplemental CJK shape database already valid · glyphs=9574 paths=112617 哄_strokes=9
+[2026-12-02 04:24:20] Supplemental CJK shape setup finished successfully
+[2026-12-05 12:56:15] Supplemental CJK shape database already valid · glyphs=9574 paths=112617 哄_strokes=9
+[2026-12-05 12:56:15] Supplemental CJK shape setup finished successfully
+[2026-12-07 09:05:20] Supplemental CJK shape database already valid · glyphs=9574 paths=112617 哄_strokes=9
+[2026-12-07 09:05:20] Supplemental CJK shape setup finished successfully
+[2026-12-08 06:19:22] Supplemental CJK shape database already valid · glyphs=9574 paths=112617 哄_strokes=9
+[2026-12-08 06:19:22] Supplemental CJK shape setup finished successfully
