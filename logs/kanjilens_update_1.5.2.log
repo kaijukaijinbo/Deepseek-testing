@@ -1,7 +1,0 @@
-﻿[2026-12-11 13:09:37] Update started. Installed=1.5.1 New=1.5.2 Folder=E:\Download\App\KanjiLens_Fusion
-[2026-12-11 13:09:38] Backed up 14 files to E:\Download\App\KanjiLens_Fusion\_old_files_backup\before_update_1.5.2_20261211_130938
-[2026-12-11 13:09:39] All files verified (SHA256).
-[2026-12-11 13:09:44] Syntax and import checks passed.
-[2026-12-11 13:10:17] GPU setup: PyTorch 2.15.0+cu134 - GPU usable: True
-[2026-12-11 13:10:17] GPU setup: already active: PyTorch already uses the GPU
-[2026-12-11 13:10:17] Update finished.
