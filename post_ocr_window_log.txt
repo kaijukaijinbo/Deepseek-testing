@@ -1,0 +1,34 @@
+KanjiLens Fusion — Post OCR Window edit log
+Place this file in: E:\Download\App\KanjiLens_Fusion\logs\
+
+Date: 2026-12-17
+Change: OCRResultDialog layout v1.2 (Template A, chosen from the three-template
+mockup reviewed at https://claude.ai/artifact/4bv1owWuAd2QLEWTfTKmMJ)
+File touched: kanjilens_fusion.pyw, class OCRResultDialog.__init__ only.
+
+What changed in the right-hand column of the OCR Result Studio tab:
+- The headword / reading / translation card (previously showing the editable
+  recognized OCR text, its reading, and the auto-looked-up translation for
+  the whole phrase) is no longer shown.
+- The "All OCR modes are ready…" activity-status line is no longer shown.
+- The "DRAW / MASK" eyebrow caption above the brush tools is removed.
+- The "N matches · M entries" caption above the dictionary list is removed.
+- The "WORD LIST" caption in the footer is removed.
+- The dictionary list : detail-panel split is widened from 4:6 to 3:7, so the
+  definition panel on the right is noticeably larger.
+
+What did NOT change:
+- The ↻ refresh-word-lists button next to the save-list dropdown is kept.
+- The left column (screenshot preview, OCR MODE strip, Trace/Mask tools,
+  Undo/Redo/Reset/Rescan) is unchanged.
+- Six-pass switching (Tab / Shift+Tab), Rescan, Accept OCR text, and Add to
+  list all work exactly as before.
+
+Functional note (read this if OCR text ever looks wrong):
+The recognized-text, reading, and translation fields still exist internally
+and still auto-populate from each OCR pass and the dictionary lookup — they
+are only hidden from view, not removed. This means there is now no way to
+manually retype or correct the recognized text/reading/translation from this
+window. If a pass misreads a character, use Tab/Shift+Tab to try another of
+the six passes, or draw over the problem area and press "Rescan marked
+image" — those are the only correction paths left in this layout.
