@@ -1,0 +1,483 @@
+KANJILENS FUSION - STEP 2 LOCAL OCR DIAGNOSTIC
+Started: 17/12/2026  7:16:37.06
+Target: E:\Download\App\KanjiLens_Fusion
+Report: C:\Users\setupmaster\Downloads\Step2_OCR_Diagnostic.txt
+
+[2026-12-17 07:16:43.691] 
+[2026-12-17 07:16:43.698] ============================================================================
+[2026-12-17 07:16:43.700] STEP 2 TESTER START
+[2026-12-17 07:16:43.701] ============================================================================
+[2026-12-17 07:16:43.702] TARGET: local installation only. No GitHub access or network requests.
+[2026-12-17 07:16:43.703] READ ONLY: does not modify app files, kill processes, change settings or restart KanjiLens.
+[2026-12-17 07:16:43.705] Purpose: identify exact main-app PID, extension parentage, and one fresh OCR attempt.
+[2026-12-17 07:16:43.706] Reproduce ONE capture while monitoring. Press Q here to stop. Automatic stop after 10 minutes.
+[2026-12-17 07:16:43.712] 
+[2026-12-17 07:16:43.713] ============================================================================
+[2026-12-17 07:16:43.714] LOCAL APP SMOKE TESTS
+[2026-12-17 07:16:43.715] ============================================================================
+[2026-12-17 07:16:43.717] Target app folder: E:\Download\App\KanjiLens_Fusion
+[2026-12-17 07:16:43.718] Report location: C:\Users\setupmaster\Downloads\Step2_OCR_Diagnostic.txt
+[2026-12-17 07:16:43.723] Computer=PC-23000 User=setupmaster PowerShell=5.1.26100.10248
+[2026-12-17 07:16:43.754] FILE PASS: kanjilens_fusion.pyw bytes=576101 modified=2026-12-17 04:30:02
+[2026-12-17 07:16:43.756] FILE PASS: kanjilens_core.py bytes=173631 modified=2026-12-14 22:41:43
+[2026-12-17 07:16:43.758] FILE PASS: kanjilens_runtime.py bytes=7003 modified=2026-12-10 12:00:00
+[2026-12-17 07:16:43.760] FILE PASS: kanjilens_capture_extension.pyw bytes=15893 modified=2026-12-10 12:00:00
+[2026-12-17 07:16:43.762] FILE PASS: kanjilens_diagnostics.py bytes=10298 modified=2026-12-10 12:00:00
+[2026-12-17 07:16:43.764] FILE PASS: kanjilens_drawpad.py bytes=22842 modified=2026-12-10 12:00:00
+[2026-12-17 07:16:43.765] FILE PASS: potplayer_server.py bytes=48563 modified=2026-12-10 12:00:00
+[2026-12-17 07:16:43.773] LOG FOUND: E:\Download\App\KanjiLens_Fusion\logs\kanjilens_capture.log bytes=1450561
+[2026-12-17 07:16:43.776] LOG FOUND: E:\Download\App\KanjiLens_Fusion\logs\kanjilens_fusion.log bytes=3763143
+[2026-12-17 07:16:43.778] APP PYTHON: E:\Download\App\KanjiLens_Fusion\.venv\Scripts\python.exe
+[2026-12-17 07:16:44.288] SYNTAX PASS: kanjilens_fusion.pyw
+[2026-12-17 07:16:44.350] SYNTAX PASS: kanjilens_capture_extension.pyw
+[2026-12-17 07:16:44.436] SYNTAX PASS: kanjilens_core.py
+[2026-12-17 07:16:44.551] SYNTAX PASS: kanjilens_runtime.py
+[2026-12-17 07:16:44.603] MODULE CHECK: torch=True manga_ocr=True PySide6=True PIL=True mss=True
+[2026-12-17 07:16:44.616] MODEL CACHE: exists=C:\Users\setupmaster\AppData\Local\KanjiLens\model_cache direct_entries=3 direct_file_bytes=9285
+[2026-12-17 07:16:44.623] CACHE DIR: hub
+[2026-12-17 07:16:44.624] CACHE DIR: xet
+[2026-12-17 07:16:44.626] CACHE FILE: .agent_harnesses.json bytes=9285
+[2026-12-17 07:16:44.677] GPU: GPU 0: NVIDIA GeForce RTX 4060 (UUID: GPU-b9454385-c35b-12e9-231e-4665b0546de1)
+[2026-12-17 07:16:44.686] 
+[2026-12-17 07:16:44.688] ============================================================================
+[2026-12-17 07:16:44.689] RECENT LOCAL HISTORY: kanjilens_capture.log (before Step 2 start)
+[2026-12-17 07:16:44.690] ============================================================================
+[2026-12-17 07:16:44.838] 2026-12-15 21:29:22.185 [INFO    ] [KanjiLensDesktopSnapshot-7] kanjilens:_capture_frames_worker:1942 | Frozen desktop frames ready · backend=MSS GDI snapshot monitors=2 desktop=3840x1080 hotkey_to_worker_ms=9.6 worker_ms=133.2 hotkey_to_ready_ms=142.8 steps={'mss_open_ms': 6.6, 'grab_ms': 108.6, 'split_ms': 6.5, 'blank_check_ms': 4.9, 'dim_ms': 6.2} dxgi_error=none
+[2026-12-17 07:16:44.840] 2026-12-15 21:29:22.225 [INFO    ] [KanjiLensCaptureLog] kanjilens:run:982 | Selector visible and painted · generation=7 hotkey_to_visible_ms=183.5
+[2026-12-17 07:16:44.841] 2026-12-15 21:29:25.518 [INFO    ] [KanjiLensNativeHotkeys] kanjilens:_commit_native_selection:2541 | Native frozen desktop ROI committed · backend=MSS GDI snapshot desktop_rect=(-581,315,-533,346) size=48x31 monitors=['MSS-Monitor-2'] frame_source=single-hotkey-desktop-grab frame_ages_ms=[2.2, 2.2] crop_ms=3.0 hotkey_to_crop_ms=3474.4
+[2026-12-17 07:16:44.842] 2026-12-15 21:36:10.218 [INFO    ] [KanjiLensCaptureLog] kanjilens:run:982 | Native capture dispatched · generation=8 selector_mode=capture-first-pending-after-delay hotkey_to_dispatch_ms=2.7 foreground_pid=16428 hwnd=0x120c96 WDA_exclusion=True DDA_exclusion=True
+[2026-12-17 07:16:44.844] 2026-12-15 21:36:10.282 [INFO    ] [KanjiLensDesktopSnapshot-8] kanjilens:_capture_frames_worker:1942 | Frozen desktop frames ready · backend=MSS GDI snapshot monitors=2 desktop=3840x1080 hotkey_to_worker_ms=2.0 worker_ms=64.3 hotkey_to_ready_ms=66.3 steps={'mss_open_ms': 2.0, 'grab_ms': 42.2, 'split_ms': 6.6, 'blank_check_ms': 3.6, 'dim_ms': 9.3} dxgi_error=none
+[2026-12-17 07:16:44.845] 2026-12-15 21:36:10.299 [INFO    ] [KanjiLensCaptureLog] kanjilens:run:982 | Selector visible and painted · generation=8 hotkey_to_visible_ms=83.6
+[2026-12-17 07:16:44.846] 2026-12-15 21:36:12.366 [INFO    ] [KanjiLensNativeHotkeys] kanjilens:_commit_native_selection:2541 | Native frozen desktop ROI committed · backend=MSS GDI snapshot desktop_rect=(-655,752,-324,911) size=331x159 monitors=['MSS-Monitor-2'] frame_source=single-hotkey-desktop-grab frame_ages_ms=[1.6, 1.6] crop_ms=2.0 hotkey_to_crop_ms=2147.5
+[2026-12-17 07:16:44.847] 2026-12-16 01:16:39.399 [INFO    ] [KanjiLensCaptureLog] kanjilens:run:982 | Native capture dispatched · generation=9 selector_mode=capture-first-pending-after-delay hotkey_to_dispatch_ms=3.1 foreground_pid=34668 hwnd=0x220b72 WDA_exclusion=True DDA_exclusion=True
+[2026-12-17 07:16:44.849] 2026-12-16 01:16:39.484 [INFO    ] [KanjiLensDesktopSnapshot-9] kanjilens:_capture_frames_worker:1942 | Frozen desktop frames ready · backend=MSS GDI snapshot monitors=2 desktop=3840x1080 hotkey_to_worker_ms=2.8 worker_ms=86.4 hotkey_to_ready_ms=89.1 steps={'mss_open_ms': 4.4, 'grab_ms': 66.9, 'split_ms': 4.9, 'blank_check_ms': 4.1, 'dim_ms': 5.8} dxgi_error=none
+[2026-12-17 07:16:44.850] 2026-12-16 01:16:39.508 [INFO    ] [KanjiLensCaptureLog] kanjilens:run:982 | Selector visible and painted · generation=9 hotkey_to_visible_ms=112.7
+[2026-12-17 07:16:44.850] 2026-12-16 01:16:41.648 [INFO    ] [KanjiLensNativeHotkeys] kanjilens:_commit_native_selection:2541 | Native frozen desktop ROI committed · backend=MSS GDI snapshot desktop_rect=(750,312,791,344) size=41x32 monitors=['MSS-Monitor-1'] frame_source=single-hotkey-desktop-grab frame_ages_ms=[2.0, 2.0] crop_ms=0.7 hotkey_to_crop_ms=2251.4
+[2026-12-17 07:16:44.851] 2026-12-16 06:35:17.453 [INFO    ] [KanjiLensCaptureLog] kanjilens:run:982 | Native capture dispatched · generation=1 selector_mode=capture-first-pending-after-delay hotkey_to_dispatch_ms=20.6 foreground_pid=36820 hwnd=0x1407ba WDA_exclusion=True DDA_exclusion=True
+[2026-12-17 07:16:44.852] 2026-12-16 06:35:17.592 [INFO    ] [KanjiLensDesktopSnapshot-1] kanjilens:_capture_frames_worker:1942 | Frozen desktop frames ready · backend=MSS GDI snapshot monitors=2 desktop=3840x1080 hotkey_to_worker_ms=19.2 worker_ms=143.9 hotkey_to_ready_ms=163.0 steps={'mss_open_ms': 13.6, 'grab_ms': 114.3, 'split_ms': 5.8, 'blank_check_ms': 2.7, 'dim_ms': 5.8} dxgi_error=none
+[2026-12-17 07:16:44.853] 2026-12-16 06:35:17.630 [INFO    ] [KanjiLensCaptureLog] kanjilens:run:982 | Selector visible and painted · generation=1 hotkey_to_visible_ms=201.7
+[2026-12-17 07:16:44.853] 2026-12-16 06:35:22.905 [INFO    ] [KanjiLensNativeHotkeys] kanjilens:_commit_native_selection:2541 | Native frozen desktop ROI committed · backend=MSS GDI snapshot desktop_rect=(1591,145,1690,313) size=99x168 monitors=['MSS-Monitor-1'] frame_source=single-hotkey-desktop-grab frame_ages_ms=[2.3, 2.4] crop_ms=57.6 hotkey_to_crop_ms=5470.3
+[2026-12-17 07:16:44.855] 2026-12-16 11:18:28.747 [INFO    ] [KanjiLensCaptureLog] kanjilens:run:982 | Native capture dispatched · generation=2 selector_mode=capture-first-pending-after-delay hotkey_to_dispatch_ms=5.2 foreground_pid=12664 hwnd=0x220954 WDA_exclusion=True DDA_exclusion=True
+[2026-12-17 07:16:44.857] 2026-12-16 11:18:28.875 [INFO    ] [KanjiLensDesktopSnapshot-2] kanjilens:_capture_frames_worker:1942 | Frozen desktop frames ready · backend=MSS GDI snapshot monitors=2 desktop=3840x1080 hotkey_to_worker_ms=4.5 worker_ms=129.0 hotkey_to_ready_ms=133.5 steps={'mss_open_ms': 7.1, 'grab_ms': 97.5, 'split_ms': 9.7, 'blank_check_ms': 3.8, 'dim_ms': 10.7} dxgi_error=none
+[2026-12-17 07:16:44.857] 2026-12-16 11:18:28.908 [INFO    ] [KanjiLensCaptureLog] kanjilens:run:982 | Selector visible and painted · generation=2 hotkey_to_visible_ms=166.4
+[2026-12-17 07:16:44.858] 2026-12-16 11:18:32.829 [INFO    ] [KanjiLensNativeHotkeys] kanjilens:_commit_native_selection:2541 | Native frozen desktop ROI committed · backend=MSS GDI snapshot desktop_rect=(534,203,572,233) size=38x30 monitors=['MSS-Monitor-1'] frame_source=single-hotkey-desktop-grab frame_ages_ms=[3.8, 3.8] crop_ms=3.0 hotkey_to_crop_ms=4085.7
+[2026-12-17 07:16:44.859] 2026-12-16 12:15:29.077 [INFO    ] [KanjiLensCaptureLog] kanjilens:run:982 | Native capture dispatched · generation=1 selector_mode=capture-first-pending-after-delay hotkey_to_dispatch_ms=5.9 foreground_pid=12664 hwnd=0x220954 WDA_exclusion=True DDA_exclusion=True
+[2026-12-17 07:16:44.860] 2026-12-16 12:15:29.222 [INFO    ] [KanjiLensDesktopSnapshot-1] kanjilens:_capture_frames_worker:1942 | Frozen desktop frames ready · backend=MSS GDI snapshot monitors=2 desktop=3840x1080 hotkey_to_worker_ms=5.7 worker_ms=145.0 hotkey_to_ready_ms=150.7 steps={'mss_open_ms': 6.6, 'grab_ms': 118.0, 'split_ms': 7.4, 'blank_check_ms': 3.9, 'dim_ms': 9.0} dxgi_error=none
+[2026-12-17 07:16:44.861] 2026-12-16 12:15:29.246 [INFO    ] [KanjiLensCaptureLog] kanjilens:run:982 | Selector visible and painted · generation=1 hotkey_to_visible_ms=174.9
+[2026-12-17 07:16:44.862] 2026-12-16 12:15:31.981 [INFO    ] [KanjiLensNativeHotkeys] kanjilens:_commit_native_selection:2541 | Native frozen desktop ROI committed · backend=MSS GDI snapshot desktop_rect=(913,928,968,972) size=55x44 monitors=['MSS-Monitor-1'] frame_source=single-hotkey-desktop-grab frame_ages_ms=[2.9, 2.9] crop_ms=2.3 hotkey_to_crop_ms=2907.4
+[2026-12-17 07:16:44.863] 2026-12-16 13:22:20.518 [INFO    ] [KanjiLensCaptureLog] kanjilens:run:982 | Native capture dispatched · generation=2 selector_mode=capture-first-pending-after-delay hotkey_to_dispatch_ms=2.5 foreground_pid=16832 hwnd=0x5208d2 WDA_exclusion=True DDA_exclusion=True
+[2026-12-17 07:16:44.864] 2026-12-16 13:22:20.601 [INFO    ] [KanjiLensDesktopSnapshot-2] kanjilens:_capture_frames_worker:1942 | Frozen desktop frames ready · backend=MSS GDI snapshot monitors=2 desktop=3840x1080 hotkey_to_worker_ms=2.2 worker_ms=83.4 hotkey_to_ready_ms=85.6 steps={'mss_open_ms': 3.7, 'grab_ms': 61.7, 'split_ms': 6.2, 'blank_check_ms': 4.3, 'dim_ms': 7.3} dxgi_error=none
+[2026-12-17 07:16:44.865] 2026-12-16 13:22:20.617 [INFO    ] [KanjiLensCaptureLog] kanjilens:run:982 | Selector visible and painted · generation=2 hotkey_to_visible_ms=102.8
+[2026-12-17 07:16:44.866] 2026-12-16 13:22:25.546 [INFO    ] [KanjiLensNativeHotkeys] kanjilens:_commit_native_selection:2541 | Native frozen desktop ROI committed · backend=MSS GDI snapshot desktop_rect=(-899,719,-832,782) size=67x63 monitors=['MSS-Monitor-2'] frame_source=single-hotkey-desktop-grab frame_ages_ms=[2.0, 2.0] crop_ms=1.2 hotkey_to_crop_ms=5028.1
+[2026-12-17 07:16:44.866] 2026-12-16 20:48:03.036 [INFO    ] [KanjiLensCaptureLog] kanjilens:run:982 | Native capture dispatched · generation=3 selector_mode=capture-first-pending-after-delay hotkey_to_dispatch_ms=4.1 foreground_pid=16832 hwnd=0x5208d2 WDA_exclusion=True DDA_exclusion=True
+[2026-12-17 07:16:44.868] 2026-12-16 20:48:03.117 [INFO    ] [KanjiLensDesktopSnapshot-3] kanjilens:_capture_frames_worker:1942 | Frozen desktop frames ready · backend=MSS GDI snapshot monitors=2 desktop=3840x1080 hotkey_to_worker_ms=3.7 worker_ms=81.7 hotkey_to_ready_ms=85.3 steps={'mss_open_ms': 2.6, 'grab_ms': 63.2, 'split_ms': 6.2, 'blank_check_ms': 3.7, 'dim_ms': 5.7} dxgi_error=none
+[2026-12-17 07:16:44.870] 2026-12-16 20:48:03.129 [INFO    ] [KanjiLensCaptureLog] kanjilens:run:982 | Selector visible and painted · generation=3 hotkey_to_visible_ms=96.9
+[2026-12-17 07:16:44.871] 2026-12-16 20:48:05.250 [INFO    ] [KanjiLensNativeHotkeys] kanjilens:_commit_native_selection:2541 | Native frozen desktop ROI committed · backend=MSS GDI snapshot desktop_rect=(-1279,931,-1192,960) size=87x29 monitors=['MSS-Monitor-2'] frame_source=single-hotkey-desktop-grab frame_ages_ms=[1.7, 1.7] crop_ms=0.4 hotkey_to_crop_ms=2215.8
+[2026-12-17 07:16:44.872] 2026-12-17 04:32:10.974 [INFO    ] [KanjiLensCaptureLog] kanjilens:run:982 | Native capture dispatched · generation=1 selector_mode=capture-first-pending-after-delay hotkey_to_dispatch_ms=0.6 foreground_pid=16832 hwnd=0x5208d2 WDA_exclusion=True DDA_exclusion=True
+[2026-12-17 07:16:44.873] 2026-12-17 04:32:11.074 [INFO    ] [KanjiLensDesktopSnapshot-1] kanjilens:_capture_frames_worker:1942 | Frozen desktop frames ready · backend=MSS GDI snapshot monitors=2 desktop=3840x1080 hotkey_to_worker_ms=0.5 worker_ms=99.8 hotkey_to_ready_ms=100.4 steps={'mss_open_ms': 3.0, 'grab_ms': 80.7, 'split_ms': 6.6, 'blank_check_ms': 2.6, 'dim_ms': 6.9} dxgi_error=none
+[2026-12-17 07:16:44.874] 2026-12-17 04:32:11.106 [INFO    ] [KanjiLensCaptureLog] kanjilens:run:982 | Selector visible and painted · generation=1 hotkey_to_visible_ms=131.9
+[2026-12-17 07:16:44.875] 2026-12-17 04:32:14.193 [INFO    ] [KanjiLensNativeHotkeys] kanjilens:_commit_native_selection:2541 | Native frozen desktop ROI committed · backend=MSS GDI snapshot desktop_rect=(-1452,973,-1417,1002) size=35x29 monitors=['MSS-Monitor-2'] frame_source=single-hotkey-desktop-grab frame_ages_ms=[2.7, 2.7] crop_ms=0.2 hotkey_to_crop_ms=3217.9
+[2026-12-17 07:16:44.885] LIVE WATCH READY: E:\Download\App\KanjiLens_Fusion\logs\kanjilens_capture.log | initial_bytes=1450561 | only changes after this point will be treated as this test
+[2026-12-17 07:16:44.887] 
+[2026-12-17 07:16:44.888] ============================================================================
+[2026-12-17 07:16:44.889] RECENT LOCAL HISTORY: kanjilens_fusion.log (before Step 2 start)
+[2026-12-17 07:16:44.890] ============================================================================
+[2026-12-17 07:16:45.036] Traceback (most recent call last):
+[2026-12-17 07:16:45.037] 2026-12-17 04:31:54.235 [INFO    ] [MainThread] kanjilens:_decks_failed:8246 | Anki deck refresh failed: Traceback (most recent call last):
+[2026-12-17 07:16:45.038] 2026-12-17 04:32:14.237 [INFO    ] [KanjiLensCaptureIPC] kanjilens:_handle_message:304 | Capture extension image received by main process · generation=1 size=35x29 ipc_to_ui_ms=46.4
+[2026-12-17 07:16:45.039] 2026-12-17 04:32:14.237 [INFO    ] [MainThread] kanjilens:_begin_inference:6655 | OCR inference queued immediately on selection · sequence=1 size=35x29 hotkey_to_queue_ms=3264.5
+[2026-12-17 07:16:45.040] 2026-12-17 04:32:14.308 [INFO    ] [MainThread] kanjilens:_region_cropped:7153 | OCR result tab opened while inference runs · sequence=1 tabs=1 size=35x29 capture_backend=MSS GDI snapshot capture_warning=False selection_to_review_ms=117.4 tab_build_ms_since_queue=70.9
+[2026-12-17 07:16:45.041] 2026-12-17 04:33:00.757 [INFO    ] [Dummy-3] kanjilens:_status:2354 | OCR 20%: Loading Japanese OCR engine (background)
+[2026-12-17 07:16:45.043] 2026-12-17 04:33:00.981 [INFO    ] [MainThread] kanjilens:_result_dialog_closed:7219 | OCR result tab closed · sequence=1 remaining_tabs=0 remaining_scans=1
+[2026-12-17 07:16:45.045] 2026-12-17 04:34:21.317 [INFO    ] [Dummy-3] kanjilens:_status:2354 | OCR 90%: Warming OCR inference runtime
+[2026-12-17 07:16:45.045] 2026-12-17 04:34:24.938 [INFO    ] [Dummy-3] kanjilens:ocr_load_models:2830 | Lens 7 six-pass OCR engine and dictionary score cache warmed
+[2026-12-17 07:16:45.046] 2026-12-17 04:34:27.336 [DEBUG   ] [Dummy-3] kanjilens.ocr_v6:ocr_get_passes:558 |   pass A (Pass A — Baseline Grayscale): beam_candidates=['一'] -> ranked_best='一'
+[2026-12-17 07:16:45.047] 2026-12-17 04:34:27.336 [DEBUG   ] [Dummy-3] kanjilens.ocr_v6:ocr_get_passes:558 |   pass B (Pass B — Adaptive High Contrast (CLAHE + Otsu)): beam_candidates=['一'] -> ranked_best='一'
+[2026-12-17 07:16:45.049] 2026-12-17 04:34:27.336 [DEBUG   ] [Dummy-3] kanjilens.ocr_v6:ocr_get_passes:558 |   pass C (Pass C — Unsharp Mask (no colour detected)): beam_candidates=['一'] -> ranked_best='一'
+[2026-12-17 07:16:45.050] 2026-12-17 04:34:27.336 [DEBUG   ] [Dummy-3] kanjilens.ocr_v6:ocr_get_passes:558 |   pass D (Pass D — Contrast Stretch (no colour detected)): beam_candidates=['一'] -> ranked_best='一'
+[2026-12-17 07:16:45.051] 2026-12-17 04:34:27.336 [DEBUG   ] [Dummy-3] kanjilens.ocr_v6:ocr_get_passes:558 |   pass E (Pass E — Plain Otsu Threshold (no colour detected)): beam_candidates=['一'] -> ranked_best='一'
+[2026-12-17 07:16:45.051] 2026-12-17 04:34:27.336 [DEBUG   ] [Dummy-3] kanjilens.ocr_v6:ocr_get_passes:558 |   pass F (Pass F — Alt. Sharpen Radius (no colour detected)): beam_candidates=['【】'] -> ranked_best='【】'
+[2026-12-17 07:16:45.052] 2026-12-17 04:34:27.336 [INFO    ] [Dummy-3] kanjilens:ocr_load_models:2844 | OCR batched decode warm-up complete · elapsed=2.366s
+[2026-12-17 07:16:45.053] 2026-12-17 04:34:27.336 [INFO    ] [Dummy-3] kanjilens:_status:2354 | OCR 100%: OCR ready · GPU (CUDA) · NVIDIA GeForce RTX 4060 · warmed in 158.2s
+[2026-12-17 07:16:45.055] 2026-12-17 04:34:27.336 [INFO    ] [Dummy-3] kanjilens:ocr_load_models:2850 | OCR model loaded and warmed: elapsed=158.178s runtime/import=141.919s model_constructor=10.241s first_inference_warmup=0.063s cache=C:\Users\setupmaster\AppData\Local\KanjiLens\model_cache
+[2026-12-17 07:16:45.056] 2026-12-17 04:34:27.336 [INFO    ] [Dummy-3] kanjilens:run:85 | Runtime task completed · id=ocr-model-warmup-startup-1797471109157357100 lane=ocr queue_ms=0.7 run_ms=158178.5 thread=Dummy-3
+[2026-12-17 07:16:45.057] 2026-12-17 04:34:27.337 [INFO    ] [Dummy-3] kanjilens:ocr_run_passes:3209 | OCR six-pass scan started: selected_size=35x29 pixels=1015 engine=Lens7-color-aware-batch
+[2026-12-17 07:16:45.059] 2026-12-17 04:34:27.338 [INFO    ] [MainThread] kanjilens:_model_warmup_done:6551 | OCR model is warm before user capture · True · GPU (CUDA) · NVIDIA GeForce RTX 4060
+[2026-12-17 07:16:45.060] 2026-12-17 04:34:27.833 [DEBUG   ] [Dummy-3] kanjilens.ocr_v6:ocr_get_passes:558 |   pass A (Pass A — Baseline Grayscale): beam_candidates=['登録'] -> ranked_best='登録'
+[2026-12-17 07:16:45.061] 2026-12-17 04:34:27.833 [DEBUG   ] [Dummy-3] kanjilens.ocr_v6:ocr_get_passes:558 |   pass B (Pass B — Adaptive High Contrast (CLAHE + Otsu)): beam_candidates=['登録'] -> ranked_best='登録'
+[2026-12-17 07:16:45.062] 2026-12-17 04:34:27.833 [DEBUG   ] [Dummy-3] kanjilens.ocr_v6:ocr_get_passes:558 |   pass C (Pass C — Unsharp Mask (no colour detected)): beam_candidates=['登録'] -> ranked_best='登録'
+[2026-12-17 07:16:45.063] 2026-12-17 04:34:27.833 [DEBUG   ] [Dummy-3] kanjilens.ocr_v6:ocr_get_passes:558 |   pass D (Pass D — Contrast Stretch (no colour detected)): beam_candidates=['登録'] -> ranked_best='登録'
+[2026-12-17 07:16:45.064] 2026-12-17 04:34:27.833 [DEBUG   ] [Dummy-3] kanjilens.ocr_v6:ocr_get_passes:558 |   pass E (Pass E — Plain Otsu Threshold (no colour detected)): beam_candidates=['登録'] -> ranked_best='登録'
+[2026-12-17 07:16:45.065] 2026-12-17 04:34:27.833 [DEBUG   ] [Dummy-3] kanjilens.ocr_v6:ocr_get_passes:558 |   pass F (Pass F — Alt. Sharpen Radius (no colour detected)): beam_candidates=['登録'] -> ranked_best='登録'
+[2026-12-17 07:16:45.066] 2026-12-17 04:34:27.833 [INFO    ] [Dummy-3] kanjilens:ocr_run_passes:3244 | OCR pass stored: index=0 key=A name=Pass A — Baseline Grayscale chars=2 candidates=1
+[2026-12-17 07:16:45.067] 2026-12-17 04:34:27.833 [INFO    ] [Dummy-3] kanjilens:ocr_run_passes:3244 | OCR pass stored: index=1 key=B name=Pass B — Adaptive High Contrast (CLAHE + Otsu) chars=2 candidates=1
+[2026-12-17 07:16:45.069] 2026-12-17 04:34:27.833 [INFO    ] [Dummy-3] kanjilens:ocr_run_passes:3244 | OCR pass stored: index=2 key=C name=Pass C — Unsharp Mask (no colour detected) chars=2 candidates=1
+[2026-12-17 07:16:45.071] 2026-12-17 04:34:27.833 [INFO    ] [Dummy-3] kanjilens:ocr_run_passes:3244 | OCR pass stored: index=3 key=D name=Pass D — Contrast Stretch (no colour detected) chars=2 candidates=1
+[2026-12-17 07:16:45.072] 2026-12-17 04:34:27.833 [INFO    ] [Dummy-3] kanjilens:ocr_run_passes:3244 | OCR pass stored: index=4 key=E name=Pass E — Plain Otsu Threshold (no colour detected) chars=2 candidates=1
+[2026-12-17 07:16:45.073] 2026-12-17 04:34:27.833 [INFO    ] [Dummy-3] kanjilens:ocr_run_passes:3244 | OCR pass stored: index=5 key=F name=Pass F — Alt. Sharpen Radius (no colour detected) chars=2 candidates=1
+[2026-12-17 07:16:45.074] 2026-12-17 04:34:27.833 [INFO    ] [Dummy-3] kanjilens:ocr_run_passes:3279 | OCR six-pass scan complete: size=35x29 elapsed=0.496s passes=6 distinct_texts=1
+[2026-12-17 07:16:45.075] 2026-12-17 04:34:27.834 [INFO    ] [MainThread] kanjilens:_on_ocr_done:7176 | Discarded OCR result for closed/stale tab: sequence=1
+[2026-12-17 07:16:45.076] LIVE WATCH READY: E:\Download\App\KanjiLens_Fusion\logs\kanjilens_fusion.log | initial_bytes=3763143 | only changes after this point will be treated as this test
+[2026-12-17 07:16:45.077] 
+[2026-12-17 07:16:45.078] ============================================================================
+[2026-12-17 07:16:45.078] LIVE MONITOR ACTIVE
+[2026-12-17 07:16:45.080] ============================================================================
+[2026-12-17 07:16:45.375] 
+[2026-12-17 07:16:45.377] ============================================================================
+[2026-12-17 07:16:45.377] PROCESS INVENTORY CHANGE
+[2026-12-17 07:16:45.379] ============================================================================
+[2026-12-17 07:16:45.380] MAIN APP MATCHES: 2
+[2026-12-17 07:16:45.383] MAIN PID=11768 PPID=22408 EXE=E:\Download\App\KanjiLens_Fusion\.venv\Scripts\pythonw.exe
+[2026-12-17 07:16:45.385] MAIN CMD="E:\Download\App\KanjiLens_Fusion\.venv\Scripts\pythonw.exe"  "E:\Download\App\KanjiLens_Fusion\kanjilens_fusion.pyw"
+[2026-12-17 07:16:45.385] MAIN PID=33672 PPID=11768 EXE=C:\Users\setupmaster\AppData\Local\Programs\Python\Python311\pythonw.exe
+[2026-12-17 07:16:45.387] MAIN CMD="C:\Users\setupmaster\AppData\Local\Programs\Python\Python311\pythonw.exe" "E:\Download\App\KanjiLens_Fusion\kanjilens_fusion.pyw"
+[2026-12-17 07:16:45.389] PROCESS WARNING: more than one local KanjiLens Fusion main-process command line was found; all are listed, none was arbitrarily selected.
+[2026-12-17 07:16:45.391] CAPTURE EXTENSION MATCHES: 2
+[2026-12-17 07:16:45.458] EXT PID=4372 PPID=33672 parent_status=MATCHES_LOCAL_MAIN_PID EXE=E:\Download\App\KanjiLens_Fusion\.venv\Scripts\pythonw.exe
+[2026-12-17 07:16:45.459] EXT CMD=E:\Download\App\KanjiLens_Fusion\.venv\Scripts\pythonw.exe E:\Download\App\KanjiLens_Fusion\kanjilens_capture_extension.pyw --pipe \\.\pipe\KanjiLensFusionCapture_33672_634ad0f477ce425f9759aa3473db9fdc --key 7d2c5b2e7ca25b4739db002888a43f9a57bde91e9f457869ba017ffccac039ea --parent-pid 33672 --combos "{\"capture\": \"ctrl+shift+1\", \"search\": \"ctrl+shift+x\"}"
+[2026-12-17 07:16:45.525] EXT PID=12508 PPID=4372 parent_status=PARENT_EXISTS_BUT_NOT_MATCHED_AS_THIS_APP EXE=C:\Users\setupmaster\AppData\Local\Programs\Python\Python311\pythonw.exe
+[2026-12-17 07:16:45.527] EXT CMD="C:\Users\setupmaster\AppData\Local\Programs\Python\Python311\pythonw.exe" E:\Download\App\KanjiLens_Fusion\kanjilens_capture_extension.pyw --pipe \\.\pipe\KanjiLensFusionCapture_33672_634ad0f477ce425f9759aa3473db9fdc --key 7d2c5b2e7ca25b4739db002888a43f9a57bde91e9f457869ba017ffccac039ea --parent-pid 33672 --combos "{\"capture\": \"ctrl+shift+1\", \"search\": \"ctrl+shift+x\"}"
+[2026-12-17 07:16:45.527] EXTENSION RELATION WARNING: extension PID 12508 is not parented by a detected local Fusion PID.
+[2026-12-17 07:16:45.559] MAIN HEALTH PID=11768 RAM_MB=5.7 THREADS=1 CPU_TOTAL_S=0.02 CPU_DELTA_5S=first-sample START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:16:45.561] PROCESS WARNING: local Fusion PID 11768 has an unusually small working set (<20 MB); verify that this is the actual GUI process.
+[2026-12-17 07:16:45.563] PROCESS WARNING: local Fusion PID 11768 has fewer than five threads; this may be a launcher/short-lived process rather than the active Qt app.
+[2026-12-17 07:16:45.568] MAIN HEALTH PID=33672 RAM_MB=147.8 THREADS=44 CPU_TOTAL_S=34.44 CPU_DELTA_5S=first-sample START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:16:50.810] MAIN HEALTH PID=11768 RAM_MB=5.7 THREADS=1 CPU_TOTAL_S=0.02 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:16:50.811] PROCESS WARNING: local Fusion PID 11768 has an unusually small working set (<20 MB); verify that this is the actual GUI process.
+[2026-12-17 07:16:50.812] PROCESS WARNING: local Fusion PID 11768 has fewer than five threads; this may be a launcher/short-lived process rather than the active Qt app.
+[2026-12-17 07:16:50.816] MAIN HEALTH PID=33672 RAM_MB=147.8 THREADS=44 CPU_TOTAL_S=34.44 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:16:56.021] MAIN HEALTH PID=11768 RAM_MB=5.7 THREADS=1 CPU_TOTAL_S=0.02 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:16:56.022] PROCESS WARNING: local Fusion PID 11768 has an unusually small working set (<20 MB); verify that this is the actual GUI process.
+[2026-12-17 07:16:56.023] PROCESS WARNING: local Fusion PID 11768 has fewer than five threads; this may be a launcher/short-lived process rather than the active Qt app.
+[2026-12-17 07:16:56.029] MAIN HEALTH PID=33672 RAM_MB=147.8 THREADS=44 CPU_TOTAL_S=34.44 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:17:00.194] HEARTBEAT: elapsed=16s attempts=0 main_processes=2 capture_processes=2
+[2026-12-17 07:17:01.342] MAIN HEALTH PID=11768 RAM_MB=5.7 THREADS=1 CPU_TOTAL_S=0.02 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:17:01.342] PROCESS WARNING: local Fusion PID 11768 has an unusually small working set (<20 MB); verify that this is the actual GUI process.
+[2026-12-17 07:17:01.344] PROCESS WARNING: local Fusion PID 11768 has fewer than five threads; this may be a launcher/short-lived process rather than the active Qt app.
+[2026-12-17 07:17:01.350] MAIN HEALTH PID=33672 RAM_MB=147.9 THREADS=44 CPU_TOTAL_S=34.7 CPU_DELTA_5S=0.266 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:17:06.552] MAIN HEALTH PID=11768 RAM_MB=5.7 THREADS=1 CPU_TOTAL_S=0.02 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:17:06.554] PROCESS WARNING: local Fusion PID 11768 has an unusually small working set (<20 MB); verify that this is the actual GUI process.
+[2026-12-17 07:17:06.555] PROCESS WARNING: local Fusion PID 11768 has fewer than five threads; this may be a launcher/short-lived process rather than the active Qt app.
+[2026-12-17 07:17:06.561] MAIN HEALTH PID=33672 RAM_MB=147.9 THREADS=44 CPU_TOTAL_S=34.72 CPU_DELTA_5S=0.016 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:17:11.771] MAIN HEALTH PID=11768 RAM_MB=5.7 THREADS=1 CPU_TOTAL_S=0.02 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:17:11.772] PROCESS WARNING: local Fusion PID 11768 has an unusually small working set (<20 MB); verify that this is the actual GUI process.
+[2026-12-17 07:17:11.773] PROCESS WARNING: local Fusion PID 11768 has fewer than five threads; this may be a launcher/short-lived process rather than the active Qt app.
+[2026-12-17 07:17:11.780] MAIN HEALTH PID=33672 RAM_MB=147.9 THREADS=44 CPU_TOTAL_S=34.72 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:17:15.954] HEARTBEAT: elapsed=32s attempts=0 main_processes=2 capture_processes=2
+[2026-12-17 07:17:17.119] MAIN HEALTH PID=11768 RAM_MB=5.7 THREADS=1 CPU_TOTAL_S=0.02 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:17:17.120] PROCESS WARNING: local Fusion PID 11768 has an unusually small working set (<20 MB); verify that this is the actual GUI process.
+[2026-12-17 07:17:17.123] PROCESS WARNING: local Fusion PID 11768 has fewer than five threads; this may be a launcher/short-lived process rather than the active Qt app.
+[2026-12-17 07:17:17.128] MAIN HEALTH PID=33672 RAM_MB=147.7 THREADS=44 CPU_TOTAL_S=34.72 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:17:22.309] MAIN HEALTH PID=11768 RAM_MB=5.7 THREADS=1 CPU_TOTAL_S=0.02 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:17:22.310] PROCESS WARNING: local Fusion PID 11768 has an unusually small working set (<20 MB); verify that this is the actual GUI process.
+[2026-12-17 07:17:22.312] PROCESS WARNING: local Fusion PID 11768 has fewer than five threads; this may be a launcher/short-lived process rather than the active Qt app.
+[2026-12-17 07:17:22.317] MAIN HEALTH PID=33672 RAM_MB=147.7 THREADS=44 CPU_TOTAL_S=34.72 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:17:27.519] MAIN HEALTH PID=11768 RAM_MB=5.7 THREADS=1 CPU_TOTAL_S=0.02 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:17:27.521] PROCESS WARNING: local Fusion PID 11768 has an unusually small working set (<20 MB); verify that this is the actual GUI process.
+[2026-12-17 07:17:27.522] PROCESS WARNING: local Fusion PID 11768 has fewer than five threads; this may be a launcher/short-lived process rather than the active Qt app.
+[2026-12-17 07:17:27.529] MAIN HEALTH PID=33672 RAM_MB=147.7 THREADS=44 CPU_TOTAL_S=34.72 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:17:31.706] HEARTBEAT: elapsed=48s attempts=0 main_processes=2 capture_processes=2
+[2026-12-17 07:17:32.856] MAIN HEALTH PID=11768 RAM_MB=5.7 THREADS=1 CPU_TOTAL_S=0.02 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:17:32.857] PROCESS WARNING: local Fusion PID 11768 has an unusually small working set (<20 MB); verify that this is the actual GUI process.
+[2026-12-17 07:17:32.858] PROCESS WARNING: local Fusion PID 11768 has fewer than five threads; this may be a launcher/short-lived process rather than the active Qt app.
+[2026-12-17 07:17:32.864] MAIN HEALTH PID=33672 RAM_MB=147.7 THREADS=44 CPU_TOTAL_S=34.72 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:17:38.056] MAIN HEALTH PID=11768 RAM_MB=5.7 THREADS=1 CPU_TOTAL_S=0.02 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:17:38.058] PROCESS WARNING: local Fusion PID 11768 has an unusually small working set (<20 MB); verify that this is the actual GUI process.
+[2026-12-17 07:17:38.060] PROCESS WARNING: local Fusion PID 11768 has fewer than five threads; this may be a launcher/short-lived process rather than the active Qt app.
+[2026-12-17 07:17:38.065] MAIN HEALTH PID=33672 RAM_MB=147.7 THREADS=44 CPU_TOTAL_S=34.72 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:17:43.256] MAIN HEALTH PID=11768 RAM_MB=5.7 THREADS=1 CPU_TOTAL_S=0.02 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:17:43.257] PROCESS WARNING: local Fusion PID 11768 has an unusually small working set (<20 MB); verify that this is the actual GUI process.
+[2026-12-17 07:17:43.258] PROCESS WARNING: local Fusion PID 11768 has fewer than five threads; this may be a launcher/short-lived process rather than the active Qt app.
+[2026-12-17 07:17:43.263] MAIN HEALTH PID=33672 RAM_MB=147.7 THREADS=44 CPU_TOTAL_S=34.72 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:17:47.449] HEARTBEAT: elapsed=64s attempts=0 main_processes=2 capture_processes=2
+[2026-12-17 07:17:48.589] MAIN HEALTH PID=11768 RAM_MB=5.7 THREADS=1 CPU_TOTAL_S=0.02 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:17:48.591] PROCESS WARNING: local Fusion PID 11768 has an unusually small working set (<20 MB); verify that this is the actual GUI process.
+[2026-12-17 07:17:48.592] PROCESS WARNING: local Fusion PID 11768 has fewer than five threads; this may be a launcher/short-lived process rather than the active Qt app.
+[2026-12-17 07:17:48.597] MAIN HEALTH PID=33672 RAM_MB=147.7 THREADS=44 CPU_TOTAL_S=34.72 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:17:53.813] MAIN HEALTH PID=11768 RAM_MB=5.7 THREADS=1 CPU_TOTAL_S=0.02 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:17:53.815] PROCESS WARNING: local Fusion PID 11768 has an unusually small working set (<20 MB); verify that this is the actual GUI process.
+[2026-12-17 07:17:53.816] PROCESS WARNING: local Fusion PID 11768 has fewer than five threads; this may be a launcher/short-lived process rather than the active Qt app.
+[2026-12-17 07:17:53.822] MAIN HEALTH PID=33672 RAM_MB=147.7 THREADS=44 CPU_TOTAL_S=34.72 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:17:59.014] MAIN HEALTH PID=11768 RAM_MB=5.7 THREADS=1 CPU_TOTAL_S=0.02 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:17:59.015] PROCESS WARNING: local Fusion PID 11768 has an unusually small working set (<20 MB); verify that this is the actual GUI process.
+[2026-12-17 07:17:59.017] PROCESS WARNING: local Fusion PID 11768 has fewer than five threads; this may be a launcher/short-lived process rather than the active Qt app.
+[2026-12-17 07:17:59.023] MAIN HEALTH PID=33672 RAM_MB=147.7 THREADS=44 CPU_TOTAL_S=34.72 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:18:03.211] HEARTBEAT: elapsed=79s attempts=0 main_processes=2 capture_processes=2
+[2026-12-17 07:18:04.354] MAIN HEALTH PID=11768 RAM_MB=5.7 THREADS=1 CPU_TOTAL_S=0.02 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:18:04.355] PROCESS WARNING: local Fusion PID 11768 has an unusually small working set (<20 MB); verify that this is the actual GUI process.
+[2026-12-17 07:18:04.357] PROCESS WARNING: local Fusion PID 11768 has fewer than five threads; this may be a launcher/short-lived process rather than the active Qt app.
+[2026-12-17 07:18:04.362] MAIN HEALTH PID=33672 RAM_MB=147.7 THREADS=44 CPU_TOTAL_S=34.72 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:18:09.546] MAIN HEALTH PID=11768 RAM_MB=5.7 THREADS=1 CPU_TOTAL_S=0.02 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:18:09.548] PROCESS WARNING: local Fusion PID 11768 has an unusually small working set (<20 MB); verify that this is the actual GUI process.
+[2026-12-17 07:18:09.549] PROCESS WARNING: local Fusion PID 11768 has fewer than five threads; this may be a launcher/short-lived process rather than the active Qt app.
+[2026-12-17 07:18:09.556] MAIN HEALTH PID=33672 RAM_MB=147.7 THREADS=44 CPU_TOTAL_S=34.73 CPU_DELTA_5S=0.016 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:18:14.750] MAIN HEALTH PID=11768 RAM_MB=5.7 THREADS=1 CPU_TOTAL_S=0.02 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:18:14.751] PROCESS WARNING: local Fusion PID 11768 has an unusually small working set (<20 MB); verify that this is the actual GUI process.
+[2026-12-17 07:18:14.753] PROCESS WARNING: local Fusion PID 11768 has fewer than five threads; this may be a launcher/short-lived process rather than the active Qt app.
+[2026-12-17 07:18:14.758] MAIN HEALTH PID=33672 RAM_MB=147.7 THREADS=44 CPU_TOTAL_S=34.75 CPU_DELTA_5S=0.016 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:18:18.938] HEARTBEAT: elapsed=95s attempts=0 main_processes=2 capture_processes=2
+[2026-12-17 07:18:20.087] MAIN HEALTH PID=11768 RAM_MB=5.7 THREADS=1 CPU_TOTAL_S=0.02 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:18:20.089] PROCESS WARNING: local Fusion PID 11768 has an unusually small working set (<20 MB); verify that this is the actual GUI process.
+[2026-12-17 07:18:20.091] PROCESS WARNING: local Fusion PID 11768 has fewer than five threads; this may be a launcher/short-lived process rather than the active Qt app.
+[2026-12-17 07:18:20.096] MAIN HEALTH PID=33672 RAM_MB=147.7 THREADS=44 CPU_TOTAL_S=34.75 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:18:25.285] MAIN HEALTH PID=11768 RAM_MB=5.7 THREADS=1 CPU_TOTAL_S=0.02 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:18:25.287] PROCESS WARNING: local Fusion PID 11768 has an unusually small working set (<20 MB); verify that this is the actual GUI process.
+[2026-12-17 07:18:25.288] PROCESS WARNING: local Fusion PID 11768 has fewer than five threads; this may be a launcher/short-lived process rather than the active Qt app.
+[2026-12-17 07:18:25.292] MAIN HEALTH PID=33672 RAM_MB=147.7 THREADS=44 CPU_TOTAL_S=34.77 CPU_DELTA_5S=0.016 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:18:30.588] MAIN HEALTH PID=11768 RAM_MB=5.7 THREADS=1 CPU_TOTAL_S=0.02 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:18:30.590] PROCESS WARNING: local Fusion PID 11768 has an unusually small working set (<20 MB); verify that this is the actual GUI process.
+[2026-12-17 07:18:30.592] PROCESS WARNING: local Fusion PID 11768 has fewer than five threads; this may be a launcher/short-lived process rather than the active Qt app.
+[2026-12-17 07:18:30.599] MAIN HEALTH PID=33672 RAM_MB=147.7 THREADS=44 CPU_TOTAL_S=34.77 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:18:34.782] HEARTBEAT: elapsed=111s attempts=0 main_processes=2 capture_processes=2
+[2026-12-17 07:18:35.933] MAIN HEALTH PID=11768 RAM_MB=5.7 THREADS=1 CPU_TOTAL_S=0.02 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:18:35.934] PROCESS WARNING: local Fusion PID 11768 has an unusually small working set (<20 MB); verify that this is the actual GUI process.
+[2026-12-17 07:18:35.935] PROCESS WARNING: local Fusion PID 11768 has fewer than five threads; this may be a launcher/short-lived process rather than the active Qt app.
+[2026-12-17 07:18:35.941] MAIN HEALTH PID=33672 RAM_MB=147.7 THREADS=44 CPU_TOTAL_S=34.77 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:18:41.154] MAIN HEALTH PID=11768 RAM_MB=5.7 THREADS=1 CPU_TOTAL_S=0.02 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:18:41.155] PROCESS WARNING: local Fusion PID 11768 has an unusually small working set (<20 MB); verify that this is the actual GUI process.
+[2026-12-17 07:18:41.156] PROCESS WARNING: local Fusion PID 11768 has fewer than five threads; this may be a launcher/short-lived process rather than the active Qt app.
+[2026-12-17 07:18:41.161] MAIN HEALTH PID=33672 RAM_MB=147.7 THREADS=44 CPU_TOTAL_S=34.77 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:18:46.372] MAIN HEALTH PID=11768 RAM_MB=5.7 THREADS=1 CPU_TOTAL_S=0.02 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:18:46.373] PROCESS WARNING: local Fusion PID 11768 has an unusually small working set (<20 MB); verify that this is the actual GUI process.
+[2026-12-17 07:18:46.375] PROCESS WARNING: local Fusion PID 11768 has fewer than five threads; this may be a launcher/short-lived process rather than the active Qt app.
+[2026-12-17 07:18:46.380] MAIN HEALTH PID=33672 RAM_MB=147.7 THREADS=44 CPU_TOTAL_S=34.77 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:18:50.563] HEARTBEAT: elapsed=127s attempts=0 main_processes=2 capture_processes=2
+[2026-12-17 07:18:51.737] MAIN HEALTH PID=11768 RAM_MB=5.7 THREADS=1 CPU_TOTAL_S=0.02 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:18:51.740] PROCESS WARNING: local Fusion PID 11768 has an unusually small working set (<20 MB); verify that this is the actual GUI process.
+[2026-12-17 07:18:51.741] PROCESS WARNING: local Fusion PID 11768 has fewer than five threads; this may be a launcher/short-lived process rather than the active Qt app.
+[2026-12-17 07:18:51.746] MAIN HEALTH PID=33672 RAM_MB=147.7 THREADS=44 CPU_TOTAL_S=34.78 CPU_DELTA_5S=0.016 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:18:56.967] MAIN HEALTH PID=11768 RAM_MB=5.7 THREADS=1 CPU_TOTAL_S=0.02 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:18:56.968] PROCESS WARNING: local Fusion PID 11768 has an unusually small working set (<20 MB); verify that this is the actual GUI process.
+[2026-12-17 07:18:56.971] PROCESS WARNING: local Fusion PID 11768 has fewer than five threads; this may be a launcher/short-lived process rather than the active Qt app.
+[2026-12-17 07:18:56.977] MAIN HEALTH PID=33672 RAM_MB=147.7 THREADS=44 CPU_TOTAL_S=34.8 CPU_DELTA_5S=0.016 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:19:02.174] MAIN HEALTH PID=11768 RAM_MB=5.7 THREADS=1 CPU_TOTAL_S=0.02 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:19:02.176] PROCESS WARNING: local Fusion PID 11768 has an unusually small working set (<20 MB); verify that this is the actual GUI process.
+[2026-12-17 07:19:02.177] PROCESS WARNING: local Fusion PID 11768 has fewer than five threads; this may be a launcher/short-lived process rather than the active Qt app.
+[2026-12-17 07:19:02.183] MAIN HEALTH PID=33672 RAM_MB=147.7 THREADS=44 CPU_TOTAL_S=34.8 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:19:06.361] HEARTBEAT: elapsed=143s attempts=0 main_processes=2 capture_processes=2
+[2026-12-17 07:19:07.527] MAIN HEALTH PID=11768 RAM_MB=5.7 THREADS=1 CPU_TOTAL_S=0.02 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:19:07.529] PROCESS WARNING: local Fusion PID 11768 has an unusually small working set (<20 MB); verify that this is the actual GUI process.
+[2026-12-17 07:19:07.531] PROCESS WARNING: local Fusion PID 11768 has fewer than five threads; this may be a launcher/short-lived process rather than the active Qt app.
+[2026-12-17 07:19:07.535] MAIN HEALTH PID=33672 RAM_MB=147.7 THREADS=44 CPU_TOTAL_S=34.8 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:19:12.751] MAIN HEALTH PID=11768 RAM_MB=5.7 THREADS=1 CPU_TOTAL_S=0.02 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:19:12.753] PROCESS WARNING: local Fusion PID 11768 has an unusually small working set (<20 MB); verify that this is the actual GUI process.
+[2026-12-17 07:19:12.755] PROCESS WARNING: local Fusion PID 11768 has fewer than five threads; this may be a launcher/short-lived process rather than the active Qt app.
+[2026-12-17 07:19:12.763] MAIN HEALTH PID=33672 RAM_MB=147.7 THREADS=44 CPU_TOTAL_S=34.81 CPU_DELTA_5S=0.016 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:19:17.959] MAIN HEALTH PID=11768 RAM_MB=5.7 THREADS=1 CPU_TOTAL_S=0.02 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:19:17.961] PROCESS WARNING: local Fusion PID 11768 has an unusually small working set (<20 MB); verify that this is the actual GUI process.
+[2026-12-17 07:19:17.963] PROCESS WARNING: local Fusion PID 11768 has fewer than five threads; this may be a launcher/short-lived process rather than the active Qt app.
+[2026-12-17 07:19:17.969] MAIN HEALTH PID=33672 RAM_MB=147.6 THREADS=43 CPU_TOTAL_S=34.81 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:19:22.132] HEARTBEAT: elapsed=158s attempts=0 main_processes=2 capture_processes=2
+[2026-12-17 07:19:23.296] MAIN HEALTH PID=11768 RAM_MB=5.7 THREADS=1 CPU_TOTAL_S=0.02 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:19:23.298] PROCESS WARNING: local Fusion PID 11768 has an unusually small working set (<20 MB); verify that this is the actual GUI process.
+[2026-12-17 07:19:23.298] PROCESS WARNING: local Fusion PID 11768 has fewer than five threads; this may be a launcher/short-lived process rather than the active Qt app.
+[2026-12-17 07:19:23.303] MAIN HEALTH PID=33672 RAM_MB=147.6 THREADS=43 CPU_TOTAL_S=34.81 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:19:28.517] MAIN HEALTH PID=11768 RAM_MB=5.7 THREADS=1 CPU_TOTAL_S=0.02 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:19:28.519] PROCESS WARNING: local Fusion PID 11768 has an unusually small working set (<20 MB); verify that this is the actual GUI process.
+[2026-12-17 07:19:28.521] PROCESS WARNING: local Fusion PID 11768 has fewer than five threads; this may be a launcher/short-lived process rather than the active Qt app.
+[2026-12-17 07:19:28.527] MAIN HEALTH PID=33672 RAM_MB=147.7 THREADS=43 CPU_TOTAL_S=35.09 CPU_DELTA_5S=0.281 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:19:33.741] MAIN HEALTH PID=11768 RAM_MB=5.7 THREADS=1 CPU_TOTAL_S=0.02 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:19:33.743] PROCESS WARNING: local Fusion PID 11768 has an unusually small working set (<20 MB); verify that this is the actual GUI process.
+[2026-12-17 07:19:33.744] PROCESS WARNING: local Fusion PID 11768 has fewer than five threads; this may be a launcher/short-lived process rather than the active Qt app.
+[2026-12-17 07:19:33.749] MAIN HEALTH PID=33672 RAM_MB=147.7 THREADS=43 CPU_TOTAL_S=35.09 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:19:37.957] HEARTBEAT: elapsed=174s attempts=0 main_processes=2 capture_processes=2
+[2026-12-17 07:19:39.112] MAIN HEALTH PID=11768 RAM_MB=5.7 THREADS=1 CPU_TOTAL_S=0.02 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:19:39.114] PROCESS WARNING: local Fusion PID 11768 has an unusually small working set (<20 MB); verify that this is the actual GUI process.
+[2026-12-17 07:19:39.115] PROCESS WARNING: local Fusion PID 11768 has fewer than five threads; this may be a launcher/short-lived process rather than the active Qt app.
+[2026-12-17 07:19:39.121] MAIN HEALTH PID=33672 RAM_MB=147.7 THREADS=44 CPU_TOTAL_S=35.09 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:19:44.333] MAIN HEALTH PID=11768 RAM_MB=5.7 THREADS=1 CPU_TOTAL_S=0.02 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:19:44.334] PROCESS WARNING: local Fusion PID 11768 has an unusually small working set (<20 MB); verify that this is the actual GUI process.
+[2026-12-17 07:19:44.335] PROCESS WARNING: local Fusion PID 11768 has fewer than five threads; this may be a launcher/short-lived process rather than the active Qt app.
+[2026-12-17 07:19:44.341] MAIN HEALTH PID=33672 RAM_MB=147.7 THREADS=44 CPU_TOTAL_S=35.09 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:19:49.565] MAIN HEALTH PID=11768 RAM_MB=5.7 THREADS=1 CPU_TOTAL_S=0.02 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:19:49.566] PROCESS WARNING: local Fusion PID 11768 has an unusually small working set (<20 MB); verify that this is the actual GUI process.
+[2026-12-17 07:19:49.568] PROCESS WARNING: local Fusion PID 11768 has fewer than five threads; this may be a launcher/short-lived process rather than the active Qt app.
+[2026-12-17 07:19:49.573] MAIN HEALTH PID=33672 RAM_MB=147.7 THREADS=44 CPU_TOTAL_S=35.09 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:19:53.787] HEARTBEAT: elapsed=190s attempts=0 main_processes=2 capture_processes=2
+[2026-12-17 07:19:54.943] MAIN HEALTH PID=11768 RAM_MB=5.7 THREADS=1 CPU_TOTAL_S=0.02 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:19:54.945] PROCESS WARNING: local Fusion PID 11768 has an unusually small working set (<20 MB); verify that this is the actual GUI process.
+[2026-12-17 07:19:54.946] PROCESS WARNING: local Fusion PID 11768 has fewer than five threads; this may be a launcher/short-lived process rather than the active Qt app.
+[2026-12-17 07:19:54.952] MAIN HEALTH PID=33672 RAM_MB=147.7 THREADS=44 CPU_TOTAL_S=35.09 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:20:00.191] MAIN HEALTH PID=11768 RAM_MB=5.7 THREADS=1 CPU_TOTAL_S=0.02 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:20:00.192] PROCESS WARNING: local Fusion PID 11768 has an unusually small working set (<20 MB); verify that this is the actual GUI process.
+[2026-12-17 07:20:00.194] PROCESS WARNING: local Fusion PID 11768 has fewer than five threads; this may be a launcher/short-lived process rather than the active Qt app.
+[2026-12-17 07:20:00.201] MAIN HEALTH PID=33672 RAM_MB=147.7 THREADS=44 CPU_TOTAL_S=35.09 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:20:05.394] MAIN HEALTH PID=11768 RAM_MB=5.7 THREADS=1 CPU_TOTAL_S=0.02 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:20:05.396] PROCESS WARNING: local Fusion PID 11768 has an unusually small working set (<20 MB); verify that this is the actual GUI process.
+[2026-12-17 07:20:05.396] PROCESS WARNING: local Fusion PID 11768 has fewer than five threads; this may be a launcher/short-lived process rather than the active Qt app.
+[2026-12-17 07:20:05.405] MAIN HEALTH PID=33672 RAM_MB=147.7 THREADS=44 CPU_TOTAL_S=35.09 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:20:09.580] HEARTBEAT: elapsed=206s attempts=0 main_processes=2 capture_processes=2
+[2026-12-17 07:20:10.728] MAIN HEALTH PID=11768 RAM_MB=5.7 THREADS=1 CPU_TOTAL_S=0.02 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:20:10.730] PROCESS WARNING: local Fusion PID 11768 has an unusually small working set (<20 MB); verify that this is the actual GUI process.
+[2026-12-17 07:20:10.731] PROCESS WARNING: local Fusion PID 11768 has fewer than five threads; this may be a launcher/short-lived process rather than the active Qt app.
+[2026-12-17 07:20:10.736] MAIN HEALTH PID=33672 RAM_MB=147.7 THREADS=44 CPU_TOTAL_S=35.09 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:20:15.928] MAIN HEALTH PID=11768 RAM_MB=5.7 THREADS=1 CPU_TOTAL_S=0.02 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:20:15.929] PROCESS WARNING: local Fusion PID 11768 has an unusually small working set (<20 MB); verify that this is the actual GUI process.
+[2026-12-17 07:20:15.931] PROCESS WARNING: local Fusion PID 11768 has fewer than five threads; this may be a launcher/short-lived process rather than the active Qt app.
+[2026-12-17 07:20:15.936] MAIN HEALTH PID=33672 RAM_MB=147.7 THREADS=44 CPU_TOTAL_S=35.09 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:20:21.137] MAIN HEALTH PID=11768 RAM_MB=5.7 THREADS=1 CPU_TOTAL_S=0.02 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:20:21.140] PROCESS WARNING: local Fusion PID 11768 has an unusually small working set (<20 MB); verify that this is the actual GUI process.
+[2026-12-17 07:20:21.141] PROCESS WARNING: local Fusion PID 11768 has fewer than five threads; this may be a launcher/short-lived process rather than the active Qt app.
+[2026-12-17 07:20:21.147] MAIN HEALTH PID=33672 RAM_MB=147.7 THREADS=44 CPU_TOTAL_S=35.09 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:20:25.314] HEARTBEAT: elapsed=221s attempts=0 main_processes=2 capture_processes=2
+[2026-12-17 07:20:26.472] MAIN HEALTH PID=11768 RAM_MB=5.7 THREADS=1 CPU_TOTAL_S=0.02 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:20:26.473] PROCESS WARNING: local Fusion PID 11768 has an unusually small working set (<20 MB); verify that this is the actual GUI process.
+[2026-12-17 07:20:26.474] PROCESS WARNING: local Fusion PID 11768 has fewer than five threads; this may be a launcher/short-lived process rather than the active Qt app.
+[2026-12-17 07:20:26.479] MAIN HEALTH PID=33672 RAM_MB=147.7 THREADS=44 CPU_TOTAL_S=35.09 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:20:31.686] MAIN HEALTH PID=11768 RAM_MB=5.7 THREADS=1 CPU_TOTAL_S=0.02 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:20:31.687] PROCESS WARNING: local Fusion PID 11768 has an unusually small working set (<20 MB); verify that this is the actual GUI process.
+[2026-12-17 07:20:31.689] PROCESS WARNING: local Fusion PID 11768 has fewer than five threads; this may be a launcher/short-lived process rather than the active Qt app.
+[2026-12-17 07:20:31.694] MAIN HEALTH PID=33672 RAM_MB=147.7 THREADS=44 CPU_TOTAL_S=35.09 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:20:36.900] MAIN HEALTH PID=11768 RAM_MB=5.7 THREADS=1 CPU_TOTAL_S=0.02 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:20:36.901] PROCESS WARNING: local Fusion PID 11768 has an unusually small working set (<20 MB); verify that this is the actual GUI process.
+[2026-12-17 07:20:36.902] PROCESS WARNING: local Fusion PID 11768 has fewer than five threads; this may be a launcher/short-lived process rather than the active Qt app.
+[2026-12-17 07:20:36.907] MAIN HEALTH PID=33672 RAM_MB=147.7 THREADS=44 CPU_TOTAL_S=35.09 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:20:41.093] HEARTBEAT: elapsed=237s attempts=0 main_processes=2 capture_processes=2
+[2026-12-17 07:20:42.247] MAIN HEALTH PID=11768 RAM_MB=5.7 THREADS=1 CPU_TOTAL_S=0.02 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:20:42.248] PROCESS WARNING: local Fusion PID 11768 has an unusually small working set (<20 MB); verify that this is the actual GUI process.
+[2026-12-17 07:20:42.248] PROCESS WARNING: local Fusion PID 11768 has fewer than five threads; this may be a launcher/short-lived process rather than the active Qt app.
+[2026-12-17 07:20:42.254] MAIN HEALTH PID=33672 RAM_MB=147.8 THREADS=45 CPU_TOTAL_S=35.11 CPU_DELTA_5S=0.016 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:20:47.474] MAIN HEALTH PID=11768 RAM_MB=5.7 THREADS=1 CPU_TOTAL_S=0.02 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:20:47.476] PROCESS WARNING: local Fusion PID 11768 has an unusually small working set (<20 MB); verify that this is the actual GUI process.
+[2026-12-17 07:20:47.477] PROCESS WARNING: local Fusion PID 11768 has fewer than five threads; this may be a launcher/short-lived process rather than the active Qt app.
+[2026-12-17 07:20:47.483] MAIN HEALTH PID=33672 RAM_MB=147.8 THREADS=45 CPU_TOTAL_S=35.12 CPU_DELTA_5S=0.016 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:20:52.689] MAIN HEALTH PID=11768 RAM_MB=5.7 THREADS=1 CPU_TOTAL_S=0.02 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:20:52.691] PROCESS WARNING: local Fusion PID 11768 has an unusually small working set (<20 MB); verify that this is the actual GUI process.
+[2026-12-17 07:20:52.692] PROCESS WARNING: local Fusion PID 11768 has fewer than five threads; this may be a launcher/short-lived process rather than the active Qt app.
+[2026-12-17 07:20:52.696] MAIN HEALTH PID=33672 RAM_MB=147.8 THREADS=45 CPU_TOTAL_S=35.12 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:20:56.873] HEARTBEAT: elapsed=253s attempts=0 main_processes=2 capture_processes=2
+[2026-12-17 07:20:58.029] MAIN HEALTH PID=11768 RAM_MB=5.7 THREADS=1 CPU_TOTAL_S=0.02 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:20:58.030] PROCESS WARNING: local Fusion PID 11768 has an unusually small working set (<20 MB); verify that this is the actual GUI process.
+[2026-12-17 07:20:58.031] PROCESS WARNING: local Fusion PID 11768 has fewer than five threads; this may be a launcher/short-lived process rather than the active Qt app.
+[2026-12-17 07:20:58.037] MAIN HEALTH PID=33672 RAM_MB=147.8 THREADS=45 CPU_TOTAL_S=35.12 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:21:03.258] MAIN HEALTH PID=11768 RAM_MB=5.7 THREADS=1 CPU_TOTAL_S=0.02 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:21:03.260] PROCESS WARNING: local Fusion PID 11768 has an unusually small working set (<20 MB); verify that this is the actual GUI process.
+[2026-12-17 07:21:03.261] PROCESS WARNING: local Fusion PID 11768 has fewer than five threads; this may be a launcher/short-lived process rather than the active Qt app.
+[2026-12-17 07:21:03.267] MAIN HEALTH PID=33672 RAM_MB=147.8 THREADS=45 CPU_TOTAL_S=35.12 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:21:08.480] MAIN HEALTH PID=11768 RAM_MB=5.7 THREADS=1 CPU_TOTAL_S=0.02 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:21:08.482] PROCESS WARNING: local Fusion PID 11768 has an unusually small working set (<20 MB); verify that this is the actual GUI process.
+[2026-12-17 07:21:08.483] PROCESS WARNING: local Fusion PID 11768 has fewer than five threads; this may be a launcher/short-lived process rather than the active Qt app.
+[2026-12-17 07:21:08.488] MAIN HEALTH PID=33672 RAM_MB=147.8 THREADS=45 CPU_TOTAL_S=35.14 CPU_DELTA_5S=0.016 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:21:12.682] HEARTBEAT: elapsed=269s attempts=0 main_processes=2 capture_processes=2
+[2026-12-17 07:21:13.859] MAIN HEALTH PID=11768 RAM_MB=5.7 THREADS=1 CPU_TOTAL_S=0.02 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:21:13.860] PROCESS WARNING: local Fusion PID 11768 has an unusually small working set (<20 MB); verify that this is the actual GUI process.
+[2026-12-17 07:21:13.862] PROCESS WARNING: local Fusion PID 11768 has fewer than five threads; this may be a launcher/short-lived process rather than the active Qt app.
+[2026-12-17 07:21:13.868] MAIN HEALTH PID=33672 RAM_MB=147.8 THREADS=45 CPU_TOTAL_S=35.14 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:21:19.063] MAIN HEALTH PID=11768 RAM_MB=5.7 THREADS=1 CPU_TOTAL_S=0.02 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:21:19.065] PROCESS WARNING: local Fusion PID 11768 has an unusually small working set (<20 MB); verify that this is the actual GUI process.
+[2026-12-17 07:21:19.065] PROCESS WARNING: local Fusion PID 11768 has fewer than five threads; this may be a launcher/short-lived process rather than the active Qt app.
+[2026-12-17 07:21:19.072] MAIN HEALTH PID=33672 RAM_MB=147.8 THREADS=45 CPU_TOTAL_S=35.14 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:21:24.296] MAIN HEALTH PID=11768 RAM_MB=5.7 THREADS=1 CPU_TOTAL_S=0.02 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:21:24.297] PROCESS WARNING: local Fusion PID 11768 has an unusually small working set (<20 MB); verify that this is the actual GUI process.
+[2026-12-17 07:21:24.298] PROCESS WARNING: local Fusion PID 11768 has fewer than five threads; this may be a launcher/short-lived process rather than the active Qt app.
+[2026-12-17 07:21:24.304] MAIN HEALTH PID=33672 RAM_MB=147.8 THREADS=45 CPU_TOTAL_S=35.14 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:21:28.497] HEARTBEAT: elapsed=285s attempts=0 main_processes=2 capture_processes=2
+[2026-12-17 07:21:29.653] MAIN HEALTH PID=11768 RAM_MB=5.7 THREADS=1 CPU_TOTAL_S=0.02 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:21:29.655] PROCESS WARNING: local Fusion PID 11768 has an unusually small working set (<20 MB); verify that this is the actual GUI process.
+[2026-12-17 07:21:29.656] PROCESS WARNING: local Fusion PID 11768 has fewer than five threads; this may be a launcher/short-lived process rather than the active Qt app.
+[2026-12-17 07:21:29.663] MAIN HEALTH PID=33672 RAM_MB=147.8 THREADS=45 CPU_TOTAL_S=35.14 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:21:34.890] MAIN HEALTH PID=11768 RAM_MB=5.7 THREADS=1 CPU_TOTAL_S=0.02 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:21:34.892] PROCESS WARNING: local Fusion PID 11768 has an unusually small working set (<20 MB); verify that this is the actual GUI process.
+[2026-12-17 07:21:34.893] PROCESS WARNING: local Fusion PID 11768 has fewer than five threads; this may be a launcher/short-lived process rather than the active Qt app.
+[2026-12-17 07:21:34.899] MAIN HEALTH PID=33672 RAM_MB=147.8 THREADS=45 CPU_TOTAL_S=35.14 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:21:40.099] MAIN HEALTH PID=11768 RAM_MB=5.7 THREADS=1 CPU_TOTAL_S=0.02 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:21:40.101] PROCESS WARNING: local Fusion PID 11768 has an unusually small working set (<20 MB); verify that this is the actual GUI process.
+[2026-12-17 07:21:40.102] PROCESS WARNING: local Fusion PID 11768 has fewer than five threads; this may be a launcher/short-lived process rather than the active Qt app.
+[2026-12-17 07:21:40.108] MAIN HEALTH PID=33672 RAM_MB=147.8 THREADS=45 CPU_TOTAL_S=35.16 CPU_DELTA_5S=0.016 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:21:44.274] HEARTBEAT: elapsed=300s attempts=0 main_processes=2 capture_processes=2
+[2026-12-17 07:21:45.429] MAIN HEALTH PID=11768 RAM_MB=5.7 THREADS=1 CPU_TOTAL_S=0.02 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:21:45.430] PROCESS WARNING: local Fusion PID 11768 has an unusually small working set (<20 MB); verify that this is the actual GUI process.
+[2026-12-17 07:21:45.431] PROCESS WARNING: local Fusion PID 11768 has fewer than five threads; this may be a launcher/short-lived process rather than the active Qt app.
+[2026-12-17 07:21:45.436] MAIN HEALTH PID=33672 RAM_MB=147.8 THREADS=45 CPU_TOTAL_S=35.16 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:21:50.600] MAIN HEALTH PID=11768 RAM_MB=5.7 THREADS=1 CPU_TOTAL_S=0.02 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:21:50.602] PROCESS WARNING: local Fusion PID 11768 has an unusually small working set (<20 MB); verify that this is the actual GUI process.
+[2026-12-17 07:21:50.603] PROCESS WARNING: local Fusion PID 11768 has fewer than five threads; this may be a launcher/short-lived process rather than the active Qt app.
+[2026-12-17 07:21:50.608] MAIN HEALTH PID=33672 RAM_MB=147.8 THREADS=45 CPU_TOTAL_S=35.19 CPU_DELTA_5S=0.031 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:21:55.835] MAIN HEALTH PID=11768 RAM_MB=5.7 THREADS=1 CPU_TOTAL_S=0.02 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:21:55.837] PROCESS WARNING: local Fusion PID 11768 has an unusually small working set (<20 MB); verify that this is the actual GUI process.
+[2026-12-17 07:21:55.838] PROCESS WARNING: local Fusion PID 11768 has fewer than five threads; this may be a launcher/short-lived process rather than the active Qt app.
+[2026-12-17 07:21:55.844] MAIN HEALTH PID=33672 RAM_MB=147.8 THREADS=45 CPU_TOTAL_S=35.2 CPU_DELTA_5S=0.016 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:22:00.017] HEARTBEAT: elapsed=316s attempts=0 main_processes=2 capture_processes=2
+[2026-12-17 07:22:01.174] MAIN HEALTH PID=11768 RAM_MB=5.7 THREADS=1 CPU_TOTAL_S=0.02 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:22:01.176] PROCESS WARNING: local Fusion PID 11768 has an unusually small working set (<20 MB); verify that this is the actual GUI process.
+[2026-12-17 07:22:01.176] PROCESS WARNING: local Fusion PID 11768 has fewer than five threads; this may be a launcher/short-lived process rather than the active Qt app.
+[2026-12-17 07:22:01.184] MAIN HEALTH PID=33672 RAM_MB=147.8 THREADS=45 CPU_TOTAL_S=35.52 CPU_DELTA_5S=0.312 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:22:06.410] MAIN HEALTH PID=11768 RAM_MB=5.7 THREADS=1 CPU_TOTAL_S=0.02 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:22:06.411] PROCESS WARNING: local Fusion PID 11768 has an unusually small working set (<20 MB); verify that this is the actual GUI process.
+[2026-12-17 07:22:06.414] PROCESS WARNING: local Fusion PID 11768 has fewer than five threads; this may be a launcher/short-lived process rather than the active Qt app.
+[2026-12-17 07:22:06.420] MAIN HEALTH PID=33672 RAM_MB=147.8 THREADS=45 CPU_TOTAL_S=35.52 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:22:16.607] LIVE kanjilens_capture.log | 2026-12-17 07:22:11.072 [INFO    ] [KanjiLensCaptureLog] kanjilens:run:982 | Native capture dispatched · generation=2 selector_mode=capture-first-pending-after-delay hotkey_to_dispatch_ms=22.7 foreground_pid=16832 hwnd=0x5208d2 WDA_exclusion=True DDA_exclusion=True
+[2026-12-17 07:22:16.627] OCR ATTEMPT #1 observed. Stage tracking reset for this capture.
+[2026-12-17 07:22:16.629] LIVE kanjilens_capture.log | 2026-12-17 07:22:11.167 [INFO    ] [KanjiLensDesktopSnapshot-2] kanjilens:_capture_frames_worker:1942 | Frozen desktop frames ready · backend=MSS GDI snapshot monitors=2 desktop=3840x1080 hotkey_to_worker_ms=19.9 worker_ms=99.8 hotkey_to_ready_ms=119.6 steps={'mss_open_ms': 15.3, 'grab_ms': 62.1, 'split_ms': 6.5, 'blank_check_ms': 4.8, 'dim_ms': 7.8} dxgi_error=none
+[2026-12-17 07:22:16.631] ERROR MARKER: relevant OCR/capture failure or traceback detected above.
+[2026-12-17 07:22:17.673] LIVE kanjilens_fusion.log | 2026-12-17 07:22:14.304 [INFO    ] [KanjiLensCaptureIPC] kanjilens:_handle_message:304 | Capture extension image received by main process · generation=2 size=37x20 ipc_to_ui_ms=11.6
+[2026-12-17 07:22:17.676] LIVE kanjilens_fusion.log | 2026-12-17 07:22:14.311 [INFO    ] [MainThread] kanjilens:_begin_inference:6655 | OCR inference queued immediately on selection · sequence=2 size=37x20 hotkey_to_queue_ms=3264.4
+[2026-12-17 07:22:17.678] LIVE kanjilens_fusion.log | 2026-12-17 07:22:14.329 [INFO    ] [MainThread] kanjilens:_native_snip_ready:6722 | Native region retained for repeat capture by geometry · screen_index=0 name=LG FULL HD desktop_rect=(0, 0, 1920, 1080) rect=(1046, 333, 1083, 353)
+[2026-12-17 07:22:17.681] LIVE kanjilens_fusion.log | 2026-12-17 07:22:14.331 [INFO    ] [MainThread] kanjilens:_native_snip_ready:6737 | Native region handed to OCR review · backend=MSS GDI snapshot size=37x20 hotkey_to_review_ms=3285.2
+[2026-12-17 07:22:17.682] LIVE kanjilens_fusion.log | 2026-12-17 07:22:14.343 [INFO    ] [Dummy-3] kanjilens:ocr_run_passes:3209 | OCR six-pass scan started: selected_size=37x20 pixels=740 engine=Lens7-color-aware-batch
+[2026-12-17 07:22:17.684] LIVE kanjilens_fusion.log | 2026-12-17 07:22:16.778 [INFO    ] [MainThread] kanjilens:_region_cropped:7153 | OCR result tab opened while inference runs · sequence=2 tabs=1 size=37x20 capture_backend=MSS GDI snapshot capture_warning=False selection_to_review_ms=2485.5 tab_build_ms_since_queue=2467.3
+[2026-12-17 07:22:17.846] MAIN HEALTH PID=11768 RAM_MB=5.7 THREADS=1 CPU_TOTAL_S=0.02 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:22:17.848] PROCESS WARNING: local Fusion PID 11768 has an unusually small working set (<20 MB); verify that this is the actual GUI process.
+[2026-12-17 07:22:17.850] PROCESS WARNING: local Fusion PID 11768 has fewer than five threads; this may be a launcher/short-lived process rather than the active Qt app.
+[2026-12-17 07:22:17.856] MAIN HEALTH PID=33672 RAM_MB=180.8 THREADS=49 CPU_TOTAL_S=35.88 CPU_DELTA_5S=0.359 START=2026-12-17 04:31:42 HWND=5244996 TITLE=KanjiLens · OCR Result Studio · OCR 2 · 37×20
+[2026-12-17 07:22:18.877] LIVE kanjilens_capture.log | 2026-12-17 07:22:11.197 [INFO    ] [KanjiLensCaptureLog] kanjilens:run:982 | Frozen desktop snapshot applied · generation=2 backend=MSS GDI snapshot monitors=2 desktop=(3840, 1080) grab_ms=62.1 split_ms=6.5 hotkey_to_snapshot_ms=119.6 capture_excluded=True
+[2026-12-17 07:22:18.878] LIVE kanjilens_capture.log | 2026-12-17 07:22:11.197 [INFO    ] [KanjiLensCaptureLog] kanjilens:run:982 | Selector visible and painted · generation=2 hotkey_to_visible_ms=151.3
+[2026-12-17 07:22:18.881] LIVE kanjilens_capture.log | 2026-12-17 07:22:14.294 [INFO    ] [KanjiLensNativeHotkeys] kanjilens:_commit_native_selection:2541 | Native frozen desktop ROI committed · backend=MSS GDI snapshot desktop_rect=(1046,333,1083,353) size=37x20 monitors=['MSS-Monitor-1'] frame_source=single-hotkey-desktop-grab frame_ages_ms=[4.3, 4.3] crop_ms=7.7 hotkey_to_crop_ms=3245.8
+[2026-12-17 07:22:18.885] CAPTURE DIMENSIONS: 37x20 = 740 pixels
+[2026-12-17 07:22:18.886] CAPTURE QUALITY WARNING: very small selection. Capture completed, but recognition reliability may be limited.
+[2026-12-17 07:22:19.899] LIVE kanjilens_fusion.log | 2026-12-17 07:22:18.930 [DEBUG   ] [Dummy-3] kanjilens.ocr_v6:ocr_get_passes:558 |   pass A (Pass A — Baseline Grayscale): beam_candidates=['楽しい'] -> ranked_best='楽しい'
+[2026-12-17 07:22:19.902] LIVE kanjilens_fusion.log | 2026-12-17 07:22:18.932 [DEBUG   ] [Dummy-3] kanjilens.ocr_v6:ocr_get_passes:558 |   pass B (Pass B — Adaptive High Contrast (CLAHE + Otsu)): beam_candidates=['楽しい'] -> ranked_best='楽しい'
+[2026-12-17 07:22:19.904] LIVE kanjilens_fusion.log | 2026-12-17 07:22:18.932 [DEBUG   ] [Dummy-3] kanjilens.ocr_v6:ocr_get_passes:558 |   pass C (Pass C — Red Channel Isolation): beam_candidates=['楽しい'] -> ranked_best='楽しい'
+[2026-12-17 07:22:19.907] LIVE kanjilens_fusion.log | 2026-12-17 07:22:18.932 [DEBUG   ] [Dummy-3] kanjilens.ocr_v6:ocr_get_passes:558 |   pass D (Pass D — Green Channel Isolation): beam_candidates=['楽しい'] -> ranked_best='楽しい'
+[2026-12-17 07:22:19.910] LIVE kanjilens_fusion.log | 2026-12-17 07:22:18.932 [DEBUG   ] [Dummy-3] kanjilens.ocr_v6:ocr_get_passes:558 |   pass E (Pass E — Blue Channel Isolation): beam_candidates=['楽しい'] -> ranked_best='楽しい'
+[2026-12-17 07:22:19.912] LIVE kanjilens_fusion.log | 2026-12-17 07:22:18.932 [DEBUG   ] [Dummy-3] kanjilens.ocr_v6:ocr_get_passes:558 |   pass F (Pass F — Saturation Extraction): beam_candidates=['悪い'] -> ranked_best='悪い'
+[2026-12-17 07:22:19.914] LIVE kanjilens_fusion.log | 2026-12-17 07:22:18.941 [INFO    ] [Dummy-3] kanjilens:ocr_run_passes:3244 | OCR pass stored: index=0 key=A name=Pass A — Baseline Grayscale chars=3 candidates=1
+[2026-12-17 07:22:19.916] LIVE kanjilens_fusion.log | 2026-12-17 07:22:18.941 [INFO    ] [Dummy-3] kanjilens:ocr_run_passes:3244 | OCR pass stored: index=1 key=B name=Pass B — Adaptive High Contrast (CLAHE + Otsu) chars=3 candidates=1
+[2026-12-17 07:22:19.920] LIVE kanjilens_fusion.log | 2026-12-17 07:22:18.941 [INFO    ] [Dummy-3] kanjilens:ocr_run_passes:3244 | OCR pass stored: index=2 key=C name=Pass C — Red Channel Isolation chars=3 candidates=1
+[2026-12-17 07:22:19.922] LIVE kanjilens_fusion.log | 2026-12-17 07:22:18.941 [INFO    ] [Dummy-3] kanjilens:ocr_run_passes:3244 | OCR pass stored: index=3 key=D name=Pass D — Green Channel Isolation chars=3 candidates=1
+[2026-12-17 07:22:19.923] LIVE kanjilens_fusion.log | 2026-12-17 07:22:18.941 [INFO    ] [Dummy-3] kanjilens:ocr_run_passes:3244 | OCR pass stored: index=4 key=E name=Pass E — Blue Channel Isolation chars=3 candidates=1
+[2026-12-17 07:22:19.926] LIVE kanjilens_fusion.log | 2026-12-17 07:22:18.943 [INFO    ] [Dummy-3] kanjilens:ocr_run_passes:3244 | OCR pass stored: index=5 key=F name=Pass F — Saturation Extraction chars=2 candidates=1
+[2026-12-17 07:22:19.928] LIVE kanjilens_fusion.log | 2026-12-17 07:22:18.944 [INFO    ] [Dummy-3] kanjilens:ocr_run_passes:3279 | OCR six-pass scan complete: size=37x20 elapsed=4.601s passes=6 distinct_texts=2
+[2026-12-17 07:22:19.929] LIVE kanjilens_fusion.log | 2026-12-17 07:22:19.037 [INFO    ] [MainThread] kanjilens:_on_ocr_done:7196 | OCR capture timings: sequence=2 model_load_or_wait=0.000s inference=4.602s total=4.634s remaining_sessions=0
+[2026-12-17 07:22:22.096] HEARTBEAT: elapsed=338s attempts=1 main_processes=2 capture_processes=2
+[2026-12-17 07:22:23.248] MAIN HEALTH PID=11768 RAM_MB=5.7 THREADS=1 CPU_TOTAL_S=0.02 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:22:23.249] PROCESS WARNING: local Fusion PID 11768 has an unusually small working set (<20 MB); verify that this is the actual GUI process.
+[2026-12-17 07:22:23.251] PROCESS WARNING: local Fusion PID 11768 has fewer than five threads; this may be a launcher/short-lived process rather than the active Qt app.
+[2026-12-17 07:22:23.256] MAIN HEALTH PID=33672 RAM_MB=197.4 THREADS=50 CPU_TOTAL_S=36.91 CPU_DELTA_5S=1.031 START=2026-12-17 04:31:42 HWND=5244996 TITLE=KanjiLens · OCR Result Studio · OCR 2 · 37×20
+[2026-12-17 07:22:28.474] MAIN HEALTH PID=11768 RAM_MB=5.7 THREADS=1 CPU_TOTAL_S=0.02 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:22:28.476] PROCESS WARNING: local Fusion PID 11768 has an unusually small working set (<20 MB); verify that this is the actual GUI process.
+[2026-12-17 07:22:28.477] PROCESS WARNING: local Fusion PID 11768 has fewer than five threads; this may be a launcher/short-lived process rather than the active Qt app.
+[2026-12-17 07:22:28.483] MAIN HEALTH PID=33672 RAM_MB=197.7 THREADS=50 CPU_TOTAL_S=37.17 CPU_DELTA_5S=0.266 START=2026-12-17 04:31:42 HWND=5244996 TITLE=KanjiLens · OCR Result Studio · OCR 2 · 37×20
+[2026-12-17 07:22:33.694] MAIN HEALTH PID=11768 RAM_MB=5.7 THREADS=1 CPU_TOTAL_S=0.02 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:22:33.695] PROCESS WARNING: local Fusion PID 11768 has an unusually small working set (<20 MB); verify that this is the actual GUI process.
+[2026-12-17 07:22:33.696] PROCESS WARNING: local Fusion PID 11768 has fewer than five threads; this may be a launcher/short-lived process rather than the active Qt app.
+[2026-12-17 07:22:33.702] MAIN HEALTH PID=33672 RAM_MB=197.9 THREADS=50 CPU_TOTAL_S=38.12 CPU_DELTA_5S=0.953 START=2026-12-17 04:31:42 HWND=5244996 TITLE=KanjiLens · OCR Result Studio · OCR 2 · 37×20
+[2026-12-17 07:22:37.888] HEARTBEAT: elapsed=354s attempts=1 main_processes=2 capture_processes=2
+[2026-12-17 07:22:39.044] MAIN HEALTH PID=11768 RAM_MB=5.7 THREADS=1 CPU_TOTAL_S=0.02 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:22:39.045] PROCESS WARNING: local Fusion PID 11768 has an unusually small working set (<20 MB); verify that this is the actual GUI process.
+[2026-12-17 07:22:39.046] PROCESS WARNING: local Fusion PID 11768 has fewer than five threads; this may be a launcher/short-lived process rather than the active Qt app.
+[2026-12-17 07:22:39.051] MAIN HEALTH PID=33672 RAM_MB=197.9 THREADS=49 CPU_TOTAL_S=38.39 CPU_DELTA_5S=0.266 START=2026-12-17 04:31:42 HWND=5244996 TITLE=KanjiLens · OCR Result Studio · OCR 2 · 37×20
+[2026-12-17 07:22:41.154] LIVE kanjilens_fusion.log | 2026-12-17 07:22:40.703 [INFO    ] [MainThread] kanjilens:_result_dialog_closed:7219 | OCR result tab closed · sequence=2 remaining_tabs=0 remaining_scans=0
+[2026-12-17 07:22:44.199] LIVE kanjilens_fusion.log | 2026-12-17 07:22:43.478 [INFO    ] [Dummy-4] kanjilens:ollama_get_models:3349 | Ollama unavailable while listing models: HTTPConnectionPool(host='127.0.0.1', port=11434): Max retries exceeded with url: /api/tags (Caused by ConnectTimeoutError(<HTTPConnection(host='127.0.0.1', port=11434) at 0x219968fc650>, 'Connection to 127.0.0.1 timed out. (connect timeout=1.2)'))
+[2026-12-17 07:22:44.340] MAIN HEALTH PID=11768 RAM_MB=5.7 THREADS=1 CPU_TOTAL_S=0.02 CPU_DELTA_5S=0 START=2026-12-17 04:31:42 HWND=0 TITLE=
+[2026-12-17 07:22:44.341] PROCESS WARNING: local Fusion PID 11768 has an unusually small working set (<20 MB); verify that this is the actual GUI process.
+[2026-12-17 07:22:44.342] PROCESS WARNING: local Fusion PID 11768 has fewer than five threads; this may be a launcher/short-lived process rather than the active Qt app.
+[2026-12-17 07:22:44.347] MAIN HEALTH PID=33672 RAM_MB=206.1 THREADS=50 CPU_TOTAL_S=38.64 CPU_DELTA_5S=0.25 START=2026-12-17 04:31:42 HWND=6883708 TITLE=KanjiLens Fusion 1.5.4
+[2026-12-17 07:22:44.355] 
+[2026-12-17 07:22:44.356] ============================================================================
+[2026-12-17 07:22:44.357] STEP 2 FINAL DIAGNOSIS
+[2026-12-17 07:22:44.358] ============================================================================
+[2026-12-17 07:22:44.360] FINDING: six-pass OCR completed. If the result was not visible, investigate OCR tab/session delivery or result rendering.
+[2026-12-17 07:22:44.362] STAGE CaptureDispatch at 2026-12-17 07:22:11.072 | 2026-12-17 07:22:11.072 [INFO    ] [KanjiLensCaptureLog] kanjilens:run:982 | Native capture dispatched · generation=2 selector_mode=capture-first-pending-after-delay hotkey_to_dispatch_ms=22.7 foreground_pid=16832 hwnd=0x5208d2 WDA_exclusion=True DDA_exclusion=True
+[2026-12-17 07:22:44.364] STAGE FramesReady at 2026-12-17 07:22:11.167 | 2026-12-17 07:22:11.167 [INFO    ] [KanjiLensDesktopSnapshot-2] kanjilens:_capture_frames_worker:1942 | Frozen desktop frames ready · backend=MSS GDI snapshot monitors=2 desktop=3840x1080 hotkey_to_worker_ms=19.9 worker_ms=99.8 hotkey_to_ready_ms=119.6 steps={'mss_open_ms': 15.3, 'grab_ms': 62.1, 'split_ms': 6.5, 'blank_check_ms': 4.8, 'dim_ms': 7.8} dxgi_error=none
+[2026-12-17 07:22:44.364] STAGE SelectorVisible at 2026-12-17 07:22:11.197 | 2026-12-17 07:22:11.197 [INFO    ] [KanjiLensCaptureLog] kanjilens:run:982 | Selector visible and painted · generation=2 hotkey_to_visible_ms=151.3
+[2026-12-17 07:22:44.366] STAGE RegionCommitted at 2026-12-17 07:22:14.294 | 2026-12-17 07:22:14.294 [INFO    ] [KanjiLensNativeHotkeys] kanjilens:_commit_native_selection:2541 | Native frozen desktop ROI committed · backend=MSS GDI snapshot desktop_rect=(1046,333,1083,353) size=37x20 monitors=['MSS-Monitor-1'] frame_source=single-hotkey-desktop-grab frame_ages_ms=[4.3, 4.3] crop_ms=7.7 hotkey_to_crop_ms=3245.8
+[2026-12-17 07:22:44.366] STAGE ImageReceived at 2026-12-17 07:22:14.331 | 2026-12-17 07:22:14.331 [INFO    ] [MainThread] kanjilens:_native_snip_ready:6737 | Native region handed to OCR review · backend=MSS GDI snapshot size=37x20 hotkey_to_review_ms=3285.2
+[2026-12-17 07:22:44.368] STAGE InferenceQueued at 2026-12-17 07:22:14.311 | 2026-12-17 07:22:14.311 [INFO    ] [MainThread] kanjilens:_begin_inference:6655 | OCR inference queued immediately on selection · sequence=2 size=37x20 hotkey_to_queue_ms=3264.4
+[2026-12-17 07:22:44.369] STAGE ReviewOpened at 2026-12-17 07:22:16.778 | 2026-12-17 07:22:16.778 [INFO    ] [MainThread] kanjilens:_region_cropped:7153 | OCR result tab opened while inference runs · sequence=2 tabs=1 size=37x20 capture_backend=MSS GDI snapshot capture_warning=False selection_to_review_ms=2485.5 tab_build_ms_since_queue=2467.3
+[2026-12-17 07:22:44.370] STAGE ScanStarted at 2026-12-17 07:22:14.343 | 2026-12-17 07:22:14.343 [INFO    ] [Dummy-3] kanjilens:ocr_run_passes:3209 | OCR six-pass scan started: selected_size=37x20 pixels=740 engine=Lens7-color-aware-batch
+[2026-12-17 07:22:44.371] STAGE ScanComplete at 2026-12-17 07:22:18.944 | 2026-12-17 07:22:18.944 [INFO    ] [Dummy-3] kanjilens:ocr_run_passes:3279 | OCR six-pass scan complete: size=37x20 elapsed=4.601s passes=6 distinct_texts=2
+[2026-12-17 07:22:44.372] STAGE ResultTabClosed at 2026-12-17 07:22:40.703 | 2026-12-17 07:22:40.703 [INFO    ] [MainThread] kanjilens:_result_dialog_closed:7219 | OCR result tab closed · sequence=2 remaining_tabs=0 remaining_scans=0
+[2026-12-17 07:22:44.373] OCR attempts observed=1 relevant error markers=1
+[2026-12-17 07:22:44.373] MONITOR STOPPED: User pressed Q
+[2026-12-17 07:22:44.375] REPORT: C:\Users\setupmaster\Downloads\Step2_OCR_Diagnostic.txt
